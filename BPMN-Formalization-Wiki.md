@@ -1,14 +1,63 @@
 # Introduction
-Business Process Modeling Notation (BPMN) is a widely used standard notation to define intra- and inter-organizational workflows.
+
+Business Process Modeling Notation (BPMN) is a widely used standard notation to define intra- and
+inter-organizational workflows.
 However, the informal description of the BPMN execution semantics leads to different interpretations
 of BPMN constructs and difficulties in checking behavioral properties.
 Thus, we propose a formalization that, compared to other approaches, covers
 most of the BPMN features.
 
 In this wiki, we will explain our formalization using **graph-transformation systems**.
-Concretely, we are using [Groove](https://groove.ewi.utwente.nl/) to run the graph transformation systems.
+Concretely, we are using [Groove](https://groove.ewi.utwente.nl/) to run the graph transformation
+systems.
 
 # Feature support comparison
 
+| Feature                                     | Van Gorp [1] | Corradini [2] | Houhou [3] | This work |
+|---------------------------------------------|--------------|---------------|------------|-----------|
+|                                             |              |               |            |           |
+| _Instantiation and termination_             |              |               |            |           |
+| Start event instantiation                   | X            | X             | X          | X         |
+| Exclusive event-based gateway instantiation | X            |               |            | X         |
+| Parallel event-based gateway instantiation  |              |               |            |           |
+| Receive task instantiation                  |              |               |            | X         |
+| Normal process completion                   | X            | X             | X          | X         |
+| _Activities_                                |              |               |            |           |
+| Activity                                    | X            | X             | X          | X         |
+| Subprocess                                  | X            |               | X          | X         |
+| Ad-hoc subprocesses                         |              |               |            |           |
+| Loop activity                               | X            |               |            |           |
+| Multiple instance activity                  |              |               |            |           |
+| _Gateways_                                  |              |               |            |           |
+| Parallel gateway                            | X            | X             | X          | X         |
+| Exclusive gateway                           | X            | X             | X          | X         |
+| Inclusive gateway (split)                   | X            | X             | X          | X         |
+| Inclusive gateway (merge)                   | X            |               | X          | X         |
+| Event-based gateway                         |              | X             | X          | X         |
+| Complex gateway                             |              |               |            |           |
+| _Events_                                    |              |               |            |           |
+| None Events                                 | X            | X             | X          | X         |
+| Message events                              | X            | X             | X          | X         |
+| Timer Events                                |              |               | X          |           |
+| Escalation Events                           |              |               |            | X         |
+| Error Events                                | X            |               |            | X         |
+| Cancel Events                               | X            |               |            |           |
+| Compensation Events                         | X            |               |            |           |
+| Conditional Events                          |              |               |            |           |
+| Link Events                                 | X            |               |            | X         |
+| Signal Events                               | X            |               |            | X         |
+| Multiple Events                             |              |               |            |           |
+| Terminate Events                            | X            | X             | X          | X         |
+| Boundary Events                             | X            |               | X          | X         |
+| Event subprocess                            |              |               |            | X         |
+
+[1]: Van Gorp, P., Dijkman, R.: A visual token-based formalization of BPMN 2.0 based on in-place transformations. Information and Software Technology 55(2), 365–394 (Feb 2013). https://doi.org/10.1016/j.infsof.2012.08.014
+
+[2]: Corradini, F., Fornari, F., Polini, A., Re, B., Tiezzi, F., Vandin, A.: A formal approach for the analysis of BPMN collaboration models. Journal of Systems and Software 180, 111007 (Oct 2021). https://doi.org/10.1016/j.jss.2021.111007
+
+[3]: Houhou, S., Baarir, S., Poizat, P., Qu ́einnec, P., Kahloul, L.: A First-Order Logic verification framework for communication-parametric and time-aware BPMN collaborations. Information Systems 104, 101765 (Feb 2022).
+https://doi.org/10.1016/j.is.2021.101765
+
 # BPMN Features
+
 [[Activities|Activities]]
