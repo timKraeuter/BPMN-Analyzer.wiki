@@ -33,3 +33,5 @@ The enumeration `ProcessState` is implemented using an abstract type with two in
 ## Groove example
 
 ![Groove Example](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/groove_sample.png)
+
+Above, you can see the same `ProcessSnapshot` as earlier but now using the **Groove syntax**.
