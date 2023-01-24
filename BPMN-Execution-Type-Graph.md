@@ -20,7 +20,8 @@ There is one `ProcessSnapshot` in the state `Running`, which holds a `Token` at 
 
 ![Example Concrete Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/bpmn_semantics-wiki.svg)
 
-Above, you can see an example in the **concrete syntax** where the green circle at the process model represent the `ProcessSnapshot` and the green circle with one inside at activity A that there is one token at this activity.
+Above, you can see the same instantiation now using the **concrete syntax** depicted in clouds.
+The green circle at the top left of the process model represents the `ProcessSnapshot` and the green circle with one inside at the bottom left of activity A that there is one token located at this activity.
 
 # Type Graph in Groove
 
