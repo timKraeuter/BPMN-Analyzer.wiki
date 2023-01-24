@@ -15,9 +15,12 @@ A `Message` has an `elementID` pointing to a `MessageFlow`.
 
 ![Example Abstract Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/abstract_syntax.svg)
 
+Above, you can see an example instantiation of the type graph as an object diagram.
+There is one `ProcessSnapshot` in the state `Running`, which holds a `Token` at the element with the id _A_.
+
 ![Example Concrete Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/bpmn_semantics-wiki.svg)
 
-Above, you can see an example in the concrete syntax where the green circle at the process model represent the `ProcessSnapshot` and the green circle with one inside at activity A that there is one token at this activity.
+Above, you can see an example in the **concrete syntax** where the green circle at the process model represent the `ProcessSnapshot` and the green circle with one inside at activity A that there is one token at this activity.
 
 # Type Graph in Groove
 
