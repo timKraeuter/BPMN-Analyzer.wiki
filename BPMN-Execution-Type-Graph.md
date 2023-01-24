@@ -13,6 +13,8 @@ A `Message` has an `elementID` pointing to a `MessageFlow`.
 
 ## Concrete syntax example
 
+![Example Abstract Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/abstract_syntax.svg)
+
 ![Example Concrete Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/bpmn_semantics-wiki.svg)
 
 # Type Graph in Groove
