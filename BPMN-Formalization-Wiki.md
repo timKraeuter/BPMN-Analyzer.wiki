@@ -11,6 +11,9 @@ In this wiki, we will explain our formalization using **graph-transformation sys
 Concretely, we are using [Groove](https://groove.ewi.utwente.nl/) to run the graph transformation
 systems.
 
+We are using attributed graph-transformation (GT) rules in our approach. The type graph to represent running BPMN instances is described 
+in [[BPMN Execution Type Graph|BPMN Execution Type Graph]].
+
 # Feature support comparison
 
 | Feature                                                                            | Van Gorp [1] | Corradini [2] | Houhou [3] | This work |
