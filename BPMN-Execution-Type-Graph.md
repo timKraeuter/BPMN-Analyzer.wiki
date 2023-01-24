@@ -11,11 +11,13 @@ Otherwise, it has the state `Running`.
 A `Token` has an `elementID`, which points to the BPMN `Activity` or the `SequenceFlow` at which it is located.
 A `Message` has an `elementID` pointing to a `MessageFlow`.
 
-## Concrete syntax example
+## Examples in abstract and concrete syntax example
 
 ![Example Abstract Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/abstract_syntax.svg)
 
 ![Example Concrete Syntax](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/bpmn_semantics-wiki.svg)
+
+Above, you can see an example in the concrete syntax where the green circle at the process model represent the `ProcessSnapshot` and the green circle with one inside at activity A that there is one token at this activity.
 
 # Type Graph in Groove
 
