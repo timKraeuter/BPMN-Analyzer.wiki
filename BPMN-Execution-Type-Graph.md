@@ -1,5 +1,7 @@
 # Type Graph as a class diagram
 
-
+![Type Graph as class diagram](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/bpmn_semantics-typegraph.svg)
 
 # Type Graph in Groove
+
+![Type Graph in Groove](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/typegraph.png)
