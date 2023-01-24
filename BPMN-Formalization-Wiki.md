@@ -23,7 +23,7 @@ systems.
 | Receive task instantiation                  |              |               |            | X         |
 | Normal process completion                   | X            | X             | X          | X         |
 | _Activities_                                |              |               |            |           |
-| Activity                                    | X            | X             | X          | X         |
+| [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)| X            | X             | X          | X         |
 | Subprocess                                  | X            |               | X          | X         |
 | Ad-hoc subprocesses                         |              |               |            |           |
 | Loop activity                               | X            |               |            |           |
