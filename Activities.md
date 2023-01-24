@@ -1,0 +1,1 @@
+Formalizing Activities is straight-forward.
