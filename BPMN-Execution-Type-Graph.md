@@ -20,7 +20,7 @@ A `Message` has an `elementID` pointing to a `MessageFlow`.
 ![Type Graph in Groove](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/typegraph.png)
 
 The Groove type graph corresponds to the class diagram above. Only the two associations `elementID` are renamed to `position`.
-The enumeration is implemented using an abstract type with two inheriting types.
+The enumeration `ProcessState` is implemented using an abstract type with two inheriting types.
 
 ## Groove example
 
