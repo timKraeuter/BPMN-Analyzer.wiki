@@ -1,3 +1,5 @@
+We are using typed GT rules in our approach. The type graph is shown as a class diagram and in groove syntax below.
+
 # Type Graph as a class diagram
 
 ![Type Graph as class diagram](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/bpmn_semantics-typegraph.svg)
