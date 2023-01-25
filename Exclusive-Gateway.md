@@ -7,7 +7,13 @@ We use the following BPMN model to describe the Formalization of BPMN activities
 
 ![Exclusive Gateway Rule to Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_A_rule.svg)
 
+The rule above implements the decision to follow the sequence flow to _Activity A_, while the rule below leads to the execution of _Activity B_.
+Together the conflicting rules implement the behavior of the _exclusive gateway e1_.
+The rules only show the parts of the BPMN process model affected by the rule application. All other parts of the given BPMN process model are not shown for better presentation.
+
 ![Exclusive Gateway Rule to Activity B](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_B_rule.svg)
+
+Furthermore, the rules only match tokens with certain positions, not the structure of the given BPMN process model (as seen in the Groove rules below). This keeps the graphs as small as possible during rewriting, leading to faster rule matching.
 
 # Rule Generation Template
 
