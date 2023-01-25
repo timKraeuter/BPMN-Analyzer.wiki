@@ -69,7 +69,3 @@ the analysis of BPMN collaboration models. Journal of Systems and Software 180, 
 verification framework for communication-parametric and time-aware BPMN collaborations. Information
 Systems 104, 101765 (Feb 2022).
 https://doi.org/10.1016/j.is.2021.101765
-
-# BPMN Features
-
-[[Activities|Activities]]
