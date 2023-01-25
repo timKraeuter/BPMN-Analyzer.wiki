@@ -13,6 +13,7 @@ systems.
 
 We are using attributed graph-transformation (GT) rules in our approach. The type graph to represent running BPMN instances is described 
 in [[BPMN Execution Type Graph|BPMN Execution Type Graph]].
+Besides the type graph for execution, we use a simplified [[BPMN Metamodel|BPMN Metamodel]] to represent the structure of BPMN process models.
 
 # Feature support comparison
 
