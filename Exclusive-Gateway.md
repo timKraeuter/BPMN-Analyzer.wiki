@@ -19,3 +19,5 @@ However, the resulting rule is simple since it only deletes a token from an inco
 ![First Groove Rule for exclusive gateway e1](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_A.png)
 
 ![Second Groove Rule for exclusive gateway e1](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_B.png)
+
+The example rules above implement the exclusive gateway e1 in Groove. The first rule implements the decision to follow the sequence flow to Activity A after e1, while the second leads to the execution of Activity B.
