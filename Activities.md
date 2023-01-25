@@ -18,6 +18,8 @@ This keeps the graphs as small as possible during rewriting, leading to faster r
 
 # Rule Generation Template
 
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
+
 ![Rule Generation Template for Activities](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/activity_template.svg)
 
 Rules for activities are generated following the schema shown in the rule generation template above.
