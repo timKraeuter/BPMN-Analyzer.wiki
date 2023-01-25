@@ -11,7 +11,11 @@ The rule above implements _Activity A_ in the shown BPMN model.
 
 # Rule Generation Template
 
-Rules for activities are generated following the same schema shown in the rule generation template above.
+![Rule Generation Template for Activities](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/activity_template.svg)
+
+Rules for activities are generated following the schema shown in the rule generation template above.
+One rule is generated for each incoming sequence flow to start the activity by deleting an incoming token.
+Furthermore, one rule is generated to end the activity by deleting its token and adding a token to each outgoing sequence flow.
 
 # Example GT rule in Groove
 
