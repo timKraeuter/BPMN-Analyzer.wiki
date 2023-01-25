@@ -9,8 +9,9 @@ We use the following BPMN model to describe the Formalization of BPMN activities
 
 The rule above implements _Activity A_ in the shown BPMN model.
 It only shows the parts of the BPMN model where tokens are located before or after rule application.
-All other parts of the given BPMN process model are now shown for better presentation purposes.
-Furthermore, the rules only match tokens with certain positions, not the structure of the given BPMN process model (as seen in the Groove rules below)
+All other parts of the given BPMN process model are not shown for better presentation.
+Furthermore, the rules only match tokens with certain positions, not the structure of the given BPMN process model (as seen in the Groove rules below).
+This keeps the graphs as small as possible during rewriting, leading to faster rule matching.
 
 # Rule Generation Template
 
