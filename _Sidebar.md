@@ -1,0 +1,1 @@
+[Rule Generator](https://bpmnanalyzer.whitefield-c9fed487.northeurope.azurecontainerapps.io/)
