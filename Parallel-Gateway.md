@@ -18,6 +18,9 @@ Furthermore, the rules only match tokens with certain positions, not the structu
 
 ![Parallel Gateway Rule Generation Template](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/pg_template.svg)
 
+A _parallel gateway_ can synchronize and fork the control flow simultaneously.
+Thus, one rule is generated that deletes one token from each incoming sequence flow and adds one to each outgoing sequence flow.
+
 # Example GT rules in Groove
 
 ![Groove Rule for parallel gateway p1](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/p1.png)
