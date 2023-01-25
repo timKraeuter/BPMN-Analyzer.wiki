@@ -1,1 +1,1 @@
-[Rule Generator](https://bpmnanalyzer.whitefield-c9fed487.northeurope.azurecontainerapps.io/)
+[Home](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki) - [Rule Generator Web Application](https://bpmnanalyzer.whitefield-c9fed487.northeurope.azurecontainerapps.io/)
