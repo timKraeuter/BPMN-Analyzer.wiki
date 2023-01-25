@@ -5,4 +5,11 @@ We use the following BPMN model to describe the Formalization of BPMN activities
 
 # Rule Generation Template
 
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
+
+![Rule Generation Template for exclusive gateways](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/exg_template.svg)
+
+Exclusive Gateways are triggered by exactly one incoming sequence flow, and exactly one outgoing sequence flow is triggered. Thus, one rule must be generated for every combination of incoming and outgoing sequence flows.
+However, the resulting rule is simple since it only deletes a token from an incoming sequence flow and adds a token to an outgoing sequence flow.
+
 # Example GT rules in Groove
