@@ -34,7 +34,7 @@ Besides the type graph for execution, we use a simplified [[BPMN Metamodel|BPMN 
 | Multiple instance activity                                                         |              |               |            |           |
 | _Gateways_                                                                         |              |               |            |           |
 | [Parallel Gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Parallel-Gateway)                                                                   | X            | X             | X          | X         |
-| Exclusive gateway                                                                  | X            | X             | X          | X         |
+| [Exclusive gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Exclusive-Gateway)                                                                  | X            | X             | X          | X         |
 | Inclusive gateway (split)                                                          | X            | X             | X          | X         |
 | Inclusive gateway (merge)                                                          | X            |               | X          | X         |
 | Event-based gateway                                                                |              | X             | X          | X         |
