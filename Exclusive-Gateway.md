@@ -5,6 +5,10 @@ We use the following BPMN model to describe the Formalization of BPMN activities
 
 # Example GT rules
 
+![Exclusive Gateway Rule to Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_A_rule.svg)
+
+![Exclusive Gateway Rule to Activity B](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_B_rule.svg)
+
 # Rule Generation Template
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
