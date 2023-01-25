@@ -1,6 +1,8 @@
 # Example BPMN model
 We use the following BPMN model to describe the Formalization of BPMN activities.
 
+![BPMN process with an exclusive gateway followed by two tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/exclusive-gateway.svg)
+
 # Example GT rules
 
 # Rule Generation Template
