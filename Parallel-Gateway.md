@@ -19,3 +19,9 @@ Furthermore, the rules only match tokens with certain positions, not the structu
 ![Parallel Gateway Rule Generation Template](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/pg_template.svg)
 
 # Example GT rules in Groove
+
+![Groove Rule for parallel gateway p1](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/p1.png)
+
+![Groove Rule for parallel gateway p2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/p2.png)
+
+The example rules above implement the parallel gateways p1 and p2 in Groove. The first rule implements p1 and forks the control flow by creating two tokens, while the second synchronizes the control flow, implementing p2.
