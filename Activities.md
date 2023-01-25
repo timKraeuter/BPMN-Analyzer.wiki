@@ -5,7 +5,9 @@ We use the following BPMN model to describe the Formalization of BPMN activities
 
 # Example GT rule
 
+![Rule to start Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks_start.svg)
 
+![Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks_end.svg)
 
 The rule above implements _Activity A_ in the shown BPMN model.
 It only shows the parts of the BPMN model where tokens are located before or after rule application.
