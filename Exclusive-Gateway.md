@@ -15,3 +15,7 @@ Exclusive Gateways are triggered by exactly one incoming sequence flow, and exac
 However, the resulting rule is simple since it only deletes a token from an incoming sequence flow and adds a token to an outgoing sequence flow.
 
 # Example GT rules in Groove
+
+![First Groove Rule for exclusive gateway e1](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_A.png)
+
+![Second Groove Rule for exclusive gateway e1](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/e1_B.png)
