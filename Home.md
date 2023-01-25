@@ -30,7 +30,7 @@ represent the structure of BPMN process models.
 | Normal process completion                                                                          | X            | X             | X          | X         |
 | _Activities_                                                                                       |              |               |            |           |
 | [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)                 | X            | X             | X          | X         |
-| [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocesses)                                                                                         | X            |               | X          | X         |
+| [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocesses)             | X            |               | X          | X         |
 | Ad-hoc subprocesses                                                                                |              |               |            |           |
 | Loop activity                                                                                      | X            |               |            |           |
 | Multiple instance activity                                                                         |              |               |            |           |
