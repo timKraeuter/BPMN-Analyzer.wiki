@@ -1,7 +1,11 @@
 # Example BPMN model
 We use the following BPMN model to describe the Formalization of BPMN activities.
 
+![BPMN Process with two tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks.svg)
+
 # Example GT rule
+
+
 
 The rule above implements _Activity A_ in the shown BPMN model.
 
@@ -11,4 +15,8 @@ Rules for activities are generated following the same schema shown in the rule g
 
 # Example GT rule in Groove
 
-The example rule for _Activity A_ looks as follows in Groove:
+![Groove Rule to start Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/A_start.png)
+
+![Groove Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/A_end.png)
+
+The example rules above implement _Activity A_ in Groove. The first rule starts the activity, while the second rule ends the activity.
