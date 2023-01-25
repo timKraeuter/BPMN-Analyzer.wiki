@@ -1,7 +1,7 @@
 # Example BPMN model
 We use the following BPMN model to describe the Formalization of **parallel gateways**.
 
-![BPMN process with a parallel gateway follow by two tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/parallel-gateway.svg)
+![BPMN process with a parallel gateway followed by two tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/parallel-gateway.svg)
 
 # Example GT rules
 
