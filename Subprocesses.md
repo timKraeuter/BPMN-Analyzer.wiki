@@ -17,7 +17,11 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 # Rule Generation Template
 
+## Subprocess with a start event
+
 ![Rule Generation Template for Subprocesses with a start event.](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_template.svg)
+
+## Subprocess without a start event
 
 # Example GT rules in Groove
 
