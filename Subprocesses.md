@@ -25,7 +25,7 @@ Subprocess termination is implemented using a generic rule (see [[Process Termin
 The rules only show the parts of the BPMN process model affected by the rule application.
 All other parts of the given BPMN process model are not shown for better presentation.
 
-![Rule to delete a subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_end.svg)
+![Rule to delete a terminated subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_end.svg)
 
 ## Subprocess without a start event
 
@@ -55,9 +55,9 @@ The rule to delete a terminated process snapshot is also generated but remains u
 ![Groove Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess.png)
 
 Above, you can see the Groove rule to start the subprocess.
-Below, you can see the Groove rule to end the subprocess.
+Below, you can see the Groove rule to delete the terminated subprocess.
 
-![Groove Rule to end a subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_subprocess.png)
+![Groove Rule to delete a terminated subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_subprocess.png)
 
 ## Subprocess without a start event
 
