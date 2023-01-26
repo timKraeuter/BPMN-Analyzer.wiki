@@ -1,12 +1,17 @@
-# Example BPMN model
+# Example BPMN models
 We use the following two BPMN models to describe the Formalization of BPMN Subprocesses (either embedded or referenced in call activities).
+
+## Subprocess with a start event
 
 ![BPMN process with a subprocess (including a start event)](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess.svg)
 
 The model above is a normal subprocess including _start event_, while the model below does not have a _start event_.
-If there is no start event in the subprocess, all activities and gateways (except Event-based gateways) **without** incoming sequence flows will receive a token when the subprocess starts.
+
+## Subprocess without a start event
 
 ![BPMN process with a subprocess (without a start event)](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess-no-start-event.svg)
+
+If there is no start event in the subprocess, all activities and gateways (except Event-based gateways) **without** incoming sequence flows will receive a token when the subprocess starts.
 
 # Example GT rules
 
@@ -16,10 +21,14 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 # Example GT rules in Groove
 
-## Normal subprocess
+## Subprocess with a start event
 
 ![Groove Rule to start a subprocess using its start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess.png)
 
-Above, you can see the Groove rule to start the subprocess. Below, you can see the Groove rule to end the subprocess.
+Above, you can see the Groove rule to start the subprocess.
+
+## Subprocess without a start event
 
 ![Groove Rule to end a subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_subprocess.png)
+
+Above, you can see the Groove rule to end the subprocess.
