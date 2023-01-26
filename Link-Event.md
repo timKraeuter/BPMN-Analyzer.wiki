@@ -9,6 +9,9 @@ We use the following BPMN model to describe the Formalization of BPMN Link Event
 
 ![Rule Generation Template for Link Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link-events_template.svg)
 
+Link throw events connect to link catch events with the same name (more precisely, the same event definition).
+Thus, a link event rule deletes an incoming tokens to a link throw event and adds tokens to all outgoing sequence flows of connected link catch events.
+
 # Example GT rules in Groove
 
 ![Groove Rule for the Link 1 event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link1event_rule.png)
