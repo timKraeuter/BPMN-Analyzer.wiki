@@ -15,6 +15,12 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 # Example GT rules
 
+## Subprocess with a start event
+
+![Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule.svg)
+
+## Subprocess without a start event
+
 # Rule Generation Template
 
 ## Subprocess with a start event
