@@ -5,11 +5,6 @@ We use the following two BPMN models to describe the Formalization of BPMN Subpr
 
 ![BPMN process with a subprocess (including a start event)](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess.svg)
 
-The rule above starts the _Subprocess A_, while the rule below deletes the terminated _Subprocess A_.
-Subprocess termination is implemented using a generic rule (see [[Process Termination|Process Termination]]).
-The rules only show the parts of the BPMN process model affected by the rule application.
-All other parts of the given BPMN process model are not shown for better presentation.
-
 The model above is a normal subprocess including _start event_, while the model below does not have a _start event_.
 
 ## Subprocess without a start event
@@ -24,9 +19,15 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 ![Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule.svg)
 
-## Subprocess without a start event
 
-![Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_no_start_event.svg)
+The rule above starts the _Subprocess A_, while the rule below deletes the terminated _Subprocess A_.
+Subprocess termination is implemented using a generic rule (see [[Process Termination|Process Termination]]).
+The rules only show the parts of the BPMN process model affected by the rule application.
+All other parts of the given BPMN process model are not shown for better presentation.
+
+![Rule to delete a subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_end.svg)
+
+## Subprocess without a start event
 
 # Rule Generation Template
 
