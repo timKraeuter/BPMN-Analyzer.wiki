@@ -13,4 +13,7 @@ We use the following BPMN model to describe the Formalization of BPMN Link Event
 
 ![Groove Rule for the Link 1 event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link1event_rule.png)
 
+The example rules implement the Link Events _Link 1_ and _Link 2_ in Groove.
+The rule above implements _Link 1_ adding two new tokens, while the rule below implements _Link 2_ adding one token.
+
 ![Groove Rule for the Link 2 event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link2event_rule.png)
