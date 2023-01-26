@@ -5,6 +5,12 @@ We use the following BPMN model to describe the Formalization of BPMN Link Event
 
 # Example GT rules
 
+![Rule for the Link 1 event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link1_rule.svg)
+
+The rule above shows the implementation of the Link Event _Link 1_, while the rule below shows the implementation of the Link Event _Link 2_.
+
+![Rule for the Link 2 event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link2_rule.svg)
+
 # Rule Generation Template
 
 ![Rule Generation Template for Link Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link-events_template.svg)
