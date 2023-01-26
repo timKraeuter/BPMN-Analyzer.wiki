@@ -31,7 +31,7 @@ All other parts of the given BPMN process model are not shown for better present
 
 ![Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_no_start_event.svg)
 
-The rule above starts the _Subprocess A_. Since the subprocess does not have start events, a token will be added to each Activity and parallel or exclusive Gateway **without** incoming sequence flows.
+The rule above starts the _Subprocess B_. Since the subprocess does not have start events, a token will be added to each Activity and parallel or exclusive Gateway **without** incoming sequence flows.
 
 # Rule Generation Template
 
