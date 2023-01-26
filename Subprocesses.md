@@ -21,9 +21,18 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 ![Rule Generation Template for Subprocesses with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_template.svg)
 
+Subprocess execution is similar to activity execution.
+The upper template generates one rule for each incoming sequence flow.
+The rule deletes an incoming token and adds a process snapshot representing a subprocess with a token at each start event.
+The bottom rule template generates one rule to delete a terminated process snapshot and adds tokens at each outgoing sequence flow.
+A generic rule terminates subprocesses (see [[Process Termination|Process Termination]]) if they neither have tokens nor subprocesses.
+
 ## Subprocess without a start event
 
 ![Rule Generation Template for Subprocesses without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_template_no_start_event.svg)
+
+The rule generation without start events is similar, except that we add a token to every activity and gateway without incoming sequence flows instead of start events.
+The rule to delete a terminated process snapshot is also generated but remains unchanged.
 
 # Example GT rules in Groove
 
