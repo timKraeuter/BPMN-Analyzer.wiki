@@ -27,7 +27,7 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 ## Subprocess with a start event
 
-![Groove Rule to start a subprocess using its start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess.png)
+![Groove Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess.png)
 
 Above, you can see the Groove rule to start the subprocess.
 Below, you can see the Groove rule to end the subprocess.
@@ -35,6 +35,8 @@ Below, you can see the Groove rule to end the subprocess.
 ![Groove Rule to end a subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_subprocess.png)
 
 ## Subprocess without a start event
+
+![Groove Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess_no_start_event.png)
 
 Above, you can see the Groove rule to start the subprocess without a start event.
 The rule to end a subprocess does not change.
