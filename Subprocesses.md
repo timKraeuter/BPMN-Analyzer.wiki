@@ -39,4 +39,6 @@ Below, you can see the Groove rule to end the subprocess.
 ![Groove Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess_no_start_event.png)
 
 Above, you can see the Groove rule to start the subprocess without a start event.
-The rule to end a subprocess does not change.
+Activity A and the gateways e1 and p1 get tokens since they do not have incoming sequence flows.
+The gateway behavior also changes to deleting tokens sitting at the gateway, not at the incoming sequence flows, as shown in [[Exclusive Gateway|Exclusive Gateway]] and [[Parallel Gateway|Parallel Gateway]].
+The rule to end the subprocess does not change.
