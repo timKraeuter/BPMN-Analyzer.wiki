@@ -21,6 +21,8 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 ## Subprocess without a start event
 
+![Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_no_start_event.svg)
+
 # Rule Generation Template
 
 ## Subprocess with a start event
