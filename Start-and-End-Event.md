@@ -5,6 +5,15 @@ We use the following BPMN model to describe the Formalization of BPMN start and 
 
 # Example GT rules
 
+![Rule for a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_rule.svg)
+
+The rule above triggers the start event.
+The rule below triggers the end event.
+The rules only show the parts of the BPMN process model affected by the rule application.
+All other parts of the given BPMN process model are not shown.
+
+![Rule for an end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_rule.svg)
+
 # Rule Generation Template
 
 Tokens on start events are deleted by start event rules, while one token for each outgoing sequence flow is added.
