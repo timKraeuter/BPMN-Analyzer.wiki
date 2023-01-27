@@ -42,7 +42,7 @@ represent the structure of BPMN process models.
 | Event-based gateway                                                                                |              | X             | X          | X         |
 | Complex gateway                                                                                    |              |               |            |           |
 | _Events_                                                                                           |              |               |            |           |
-| None Events                                                                                        | X            | X             | X          | X         |
+| [None Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)                                                                                        | X            | X             | X          | X         |
 | [Message events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Message-Event)        | X            | X             | X          | X         |
 | Timer Events                                                                                       |              |               | X          |           |
 | Escalation Events                                                                                  |              |               |            | X         |
