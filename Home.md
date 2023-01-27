@@ -50,7 +50,7 @@ represent the structure of BPMN process models.
 | Cancel Events                                                                                      | X            |               |            |           |
 | Compensation Events                                                                                | X            |               |            |           |
 | Conditional Events                                                                                 |              |               |            |           |
-| [Link Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)                                                                                        | X            |               |            | X         |
+| [Link Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)              | X            |               |            | X         |
 | Signal Events                                                                                      | X            |               |            | X         |
 | Multiple Events                                                                                    |              |               |            |           |
 | Terminate Events                                                                                   | X            | X             | X          | X         |
