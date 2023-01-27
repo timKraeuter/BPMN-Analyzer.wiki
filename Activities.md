@@ -9,7 +9,7 @@ We use the following BPMN model to describe the Formalization of BPMN activities
 
 The rule above starts _Activity A_, while the rule below ends _Activity A_.
 The rules only show the parts of the BPMN process model affected by the rule application.
-All other parts of the given BPMN process model are not shown for better presentation.
+All other parts of the given BPMN process model are not shown.
 
 ![Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks_end.svg)
 
