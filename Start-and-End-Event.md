@@ -18,3 +18,10 @@ However, they do not terminate processes.
 A generic rule terminates processes (see [[Process Termination|Process Termination]]) if they neither have tokens nor subprocesses.
 
 # Example GT rules in Groove
+
+![Groove Rule for the start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_rule.png)
+
+Above, you can see the Groove rule for start event.
+The Groove rule for the end event is shown below.
+
+![Groove Rule for the end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_rule.png)
