@@ -23,11 +23,11 @@ represent the structure of BPMN process models.
 |----------------------------------------------------------------------------------------------------|--------------|---------------|------------|-----------|
 |                                                                                                    |              |               |            |           |
 | _Instantiation and termination_                                                                    |              |               |            |           |
-| Start event instantiation                                                                          | X            | X             | X          | X         |
+| [Start event instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)                                                                          | X            | X             | X          | X         |
 | Exclusive event-based gateway instantiation                                                        | X            |               |            | X         |
 | Parallel event-based gateway instantiation                                                         |              |               |            |           |
 | Receive task instantiation                                                                         |              |               |            | X         |
-| Normal process completion                                                                          | X            | X             | X          | X         |
+| [Normal process completion](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)                                                                          | X            | X             | X          | X         |
 | _Activities_                                                                                       |              |               |            |           |
 | [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)                 | X            | X             | X          | X         |
 | [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocesses)             | X            |               | X          | X         |
