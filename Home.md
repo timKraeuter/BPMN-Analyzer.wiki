@@ -19,43 +19,43 @@ represent the structure of BPMN process models.
 
 # Feature support comparison
 
-| Feature                                                                                            | Van Gorp [1] | Corradini [2] | Houhou [3] | This work |
-|----------------------------------------------------------------------------------------------------|--------------|---------------|------------|-----------|
-|                                                                                                    |              |               |            |           |
-| _Instantiation and termination_                                                                    |              |               |            |           |
-| [Start event instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)                                                                          | X            | X             | X          | X         |
-| Exclusive event-based gateway instantiation                                                        | X            |               |            | X         |
-| Parallel event-based gateway instantiation                                                         |              |               |            |           |
-| Receive task instantiation                                                                         |              |               |            | X         |
-| [Normal process completion](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)                                                                          | X            | X             | X          | X         |
-| _Activities_                                                                                       |              |               |            |           |
-| [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)                 | X            | X             | X          | X         |
-| [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocesses)             | X            |               | X          | X         |
-| Ad-hoc subprocesses                                                                                |              |               |            |           |
-| Loop activity                                                                                      | X            |               |            |           |
-| Multiple instance activity                                                                         |              |               |            |           |
-| _Gateways_                                                                                         |              |               |            |           |
-| [Parallel Gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Parallel-Gateway)   | X            | X             | X          | X         |
-| [Exclusive gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Exclusive-Gateway) | X            | X             | X          | X         |
-| Inclusive gateway (split)                                                                          | X            | X             | X          | X         |
-| Inclusive gateway (merge)                                                                          | X            |               | X          | X         |
-| Event-based gateway                                                                                |              | X             | X          | X         |
-| Complex gateway                                                                                    |              |               |            |           |
-| _Events_                                                                                           |              |               |            |           |
-| [None Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)                                                                                        | X            | X             | X          | X         |
-| [Message events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Message-Event)        | X            | X             | X          | X         |
-| Timer Events                                                                                       |              |               | X          |           |
-| Escalation Events                                                                                  |              |               |            | X         |
-| Error Events                                                                                       | X            |               |            | X         |
-| Cancel Events                                                                                      | X            |               |            |           |
-| Compensation Events                                                                                | X            |               |            |           |
-| Conditional Events                                                                                 |              |               |            |           |
-| [Link Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)              | X            |               |            | X         |
-| Signal Events                                                                                      | X            |               |            | X         |
-| Multiple Events                                                                                    |              |               |            |           |
-| Terminate Events                                                                                   | X            | X             | X          | X         |
-| Boundary Events                                                                                    | X            |               | X          | X         |
-| Event subprocess                                                                                   |              |               |            | X         |
+| Feature                                                                                                      | Van Gorp [1] | Corradini [2] | Houhou [3] | This work |
+|--------------------------------------------------------------------------------------------------------------|--------------|---------------|------------|-----------|
+|                                                                                                              |              |               |            |           |
+| _Instantiation and termination_                                                                              |              |               |            |           |
+| [Start event instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event) | X            | X             | X          | X         |
+| Exclusive event-based gateway instantiation                                                                  | X            |               |            | X         |
+| Parallel event-based gateway instantiation                                                                   |              |               |            |           |
+| Receive task instantiation                                                                                   |              |               |            | X         |
+| [Normal process completion](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event) | X            | X             | X          | X         |
+| _Activities_                                                                                                 |              |               |            |           |
+| [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)                           | X            | X             | X          | X         |
+| [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocesses)                       | X            |               | X          | X         |
+| Ad-hoc subprocesses                                                                                          |              |               |            |           |
+| Loop activity                                                                                                | X            |               |            |           |
+| Multiple instance activity                                                                                   |              |               |            |           |
+| _Gateways_                                                                                                   |              |               |            |           |
+| [Parallel Gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Parallel-Gateway)             | X            | X             | X          | X         |
+| [Exclusive gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Exclusive-Gateway)           | X            | X             | X          | X         |
+| Inclusive gateway (split)                                                                                    | X            | X             | X          | X         |
+| Inclusive gateway (merge)                                                                                    | X            |               | X          | X         |
+| Event-based gateway                                                                                          |              | X             | X          | X         |
+| Complex gateway                                                                                              |              |               |            |           |
+| _Events_                                                                                                     |              |               |            |           |
+| [None Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)               | X            | X             | X          | X         |
+| [Message events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Message-Event)                  | X            | X             | X          | X         |
+| Timer Events                                                                                                 |              |               | X          |           |
+| Escalation Events                                                                                            |              |               |            | X         |
+| Error Events                                                                                                 | X            |               |            | X         |
+| Cancel Events                                                                                                | X            |               |            |           |
+| Compensation Events                                                                                          | X            |               |            |           |
+| Conditional Events                                                                                           |              |               |            |           |
+| [Link Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)                        | X            |               |            | X         |
+| Signal Events                                                                                                | X            |               |            | X         |
+| Multiple Events                                                                                              |              |               |            |           |
+| Terminate Events                                                                                             | X            | X             | X          | X         |
+| Boundary Events                                                                                              | X            |               | X          | X         |
+| Event subprocess                                                                                             |              |               |            | X         |
 
 [1]: Van Gorp, P., Dijkman, R.: A visual token-based formalization of BPMN 2.0 based on in-place
 transformations. Information and Software Technology 55(2), 365–394 (Feb
