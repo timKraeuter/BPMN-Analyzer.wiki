@@ -14,18 +14,18 @@ The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Meta
 
 ![Rule Generation Template for Message Throw and Catch Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message_event_template.svg)
 
-The first rule template describes how `MITE`s interact with `MICE`.
+The **first rule** template describes how `MITE`s interact with `MICE`.
 A `MITE` deletes an incoming token and adds a token at each outgoing sequence flow.
 In addition, it sends one message to each waiting process by adding it to the incoming messages of the process.
 However, sending each message is **optional**, meaning that if a process is not ready to consume a message immediately, the message is not added.
 
-The second rule shows how `MITE`s trigger new processes when interacting with `MSE`.
+The **second rul**e shows how `MITE`s trigger new processes when interacting with `MSE`.
 For each receiving `MSE`, a new process snapshot with one token at each outgoing sequence flow is added.
 It is worth noting that a `MITE` can interact with `MICE`s and `MSE` _simultaneously_, as in the example BPMN model above.
 Thus, the first and second rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one `MITE`.
 We only separated message throw behavior into two rule templates for presentation purposes.
 
-The third rule shows how `MICE` are triggered by incoming messages.
+The **third rule** shows how `MICE` are triggered by incoming messages.
 Thus, one rule is generated for each incoming message flow.
 A `MICE` deletes an incoming message and token while adding a token at each outgoing sequence flow.
 
