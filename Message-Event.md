@@ -8,7 +8,7 @@ The first message flow targets the message intermediate catch event (`MICE`) in 
 
 # Example GT rules
 
-![Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/97f27a9b89ab3f21ba99ba67fe0381f5d1d65c6c/artifacts/figures/wiki/message-event-rule.svg)
+![Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/message-event-rule.svg)
 
 ![Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/97f27a9b89ab3f21ba99ba67fe0381f5d1d65c6c/artifacts/figures/wiki/message-event-catch.svg)
 
