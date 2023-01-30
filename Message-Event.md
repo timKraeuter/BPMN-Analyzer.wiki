@@ -46,7 +46,7 @@ A `MICE` deletes an incoming message and token while adding a token at each outg
 ![Groove Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event.png)
 
 The rule above implements the message throw event of process M1 in Groove.
-An M2 process gets a new message if it is currently waiting at the message catch event, while a new M3 process is started due to the message start event.
+An M2 process gets a new message if it is currently waiting (see the optional `exists`) at the message catch event, while a new M3 process is started due to the message start event.
 
 The rule below implements the message catch event of process M2 in Groove.
 It consumes the received message, deletes all other messages (see `!=` and `forAll`), and moves the token to the outgoing flow of the message catch event.
