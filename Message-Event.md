@@ -3,14 +3,29 @@ We use the following BPMN model to describe the Formalization of BPMN message ev
 
 ![BPMN Process with message throw and catch events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event.svg)
 
-The message throw event has two outgoing message flows.
-The first message flow targets the message catch event in the _process M2_ and the second message flows targets a message start event in the _process M3_.
+The message intermediate throw event (MITE) has two outgoing message flows.
+The first message flow targets the message intermediate catch event (MICE) in the _process M2_, and the second message flows targets a message start event (MSE) in the _process M3_.
 
 # Example GT rules
 
 # Rule Generation Template
 
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
+
 ![Rule Generation Template for Message Throw and Catch Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message_event_template.svg)
+
+The first rule template describes how `MITE`s interact with `MICE`.
+A `MITE` deletes an incoming token and adds a token at each outgoing sequence flow.
+In addition, it sends one message to each waiting process by adding it to the incoming messages of the process.
+However, sending each message is **optional**, meaning that if a process is not ready to consume a message immediately, the message is not added.
+
+The second rule shows how `MITE`s trigger new processes when interacting with `MSE`.
+For each receiving `MSE`, a new process snapshot with one token at each outgoing sequence flow is added.
+It is worth noting that a MITE might interact with MICEs and `MSE` _simultaneously_, as in the example BPMN model above.
+Thus, the first and second rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one MITE.
+We only separated message throw behavior into two rule templates for presentation purposes.
+
+The third rule
 
 # Example GT rules in Groove
 
