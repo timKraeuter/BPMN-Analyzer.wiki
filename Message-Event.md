@@ -10,6 +10,8 @@ The first message flow targets the message catch event in the _process M2_ and t
 
 # Rule Generation Template
 
+![Rule Generation Template for Message Throw and Catch Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message_event_template.svg)
+
 # Example GT rules in Groove
 
 ![Groove Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event.png)
