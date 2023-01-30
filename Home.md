@@ -6,6 +6,9 @@ However, the informal description of the BPMN execution semantics leads to diffe
 of BPMN constructs and difficulties in checking behavioral properties.
 Thus, we propose a formalization that, compared to other approaches, covers
 most of the BPMN features.
+The following figure gives an overview of the supported BPMN features and is compared to other approaches in the [next section](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki#feature-support-comparison).
+
+![Overview of the supported BPMN features](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/feature-overview.svg)
 
 In this wiki, we will explain our formalization using **graph-transformation systems**.
 Concretely, we are using [Groove](https://groove.ewi.utwente.nl/) to run the graph transformation
