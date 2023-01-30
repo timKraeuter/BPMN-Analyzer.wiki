@@ -10,11 +10,11 @@ The first message flow targets the message intermediate catch event (`MICE`) in 
 
 ![Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/message-event-rule.svg)
 
-The rule above implements the message throw event of process M1.
-An M2 process gets a new message if it is currently waiting at the message catch event (see optional part), while a new M3 process is started due to the message start event.
+The rule above implements the `MITE` of process M1.
+An M2 process gets a new message if it waits at the `MICE` (see optional part), while a new M3 process is started due to the `MSE`.
 
-The rule below implements the message catch event of process M2 in Groove.
-It consumes the received message and moves the token to the outgoing flow of the message catch event.
+The rule below implements the `MICE` of process M2 in Groove.
+It consumes the received message and moves the token to the outgoing flow of the `MICE`.
 
 ![Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/97f27a9b89ab3f21ba99ba67fe0381f5d1d65c6c/artifacts/figures/wiki/message-event-catch.svg)
 
@@ -45,10 +45,10 @@ A `MICE` deletes an incoming message and token while adding a token at each outg
 
 ![Groove Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event.png)
 
-The rule above implements the message throw event of process M1 in Groove.
-An M2 process gets a new message if it is currently waiting (see the optional `exists`) at the message catch event, while a new M3 process is started due to the message start event.
+The rule above implements the `MITE` of process M1 in Groove.
+An M2 process gets a new message if it waits at the `MICE` (see the optional `exists`), while a new M3 process is started due to the `MSE`.
 
-The rule below implements the message catch event of process M2 in Groove.
-It consumes the received message, deletes all other messages (see `!=` and `forAll`), and moves the token to the outgoing flow of the message catch event.
+The rule below implements the `MICE` of process M2 in Groove.
+It consumes the received message, deletes all other messages (see `!=` and `forAll`), and moves the token to the outgoing flow of the `MICE`.
 
 ![Groove Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event-catch.png)
