@@ -13,3 +13,11 @@ The first message flow targets the message catch event in the _process M2_ and t
 # Example GT rules in Groove
 
 ![Groove Rule to throw a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event.png)
+
+The rule above implements the message throw event of process M1 in Groove.
+An M2 process gets a new message if it is currently waiting at the message catch event, while a new M3 process is started due to the message start event.
+
+The rule below implements the message catch event of process M2 in Groove.
+It consumes the received message, deletes all other messages (see `!=` and `forAll`), and moves the token to the outgoing flow of the message catch event.
+
+![Groove Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event-catch.png)
