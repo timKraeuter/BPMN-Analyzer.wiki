@@ -13,7 +13,7 @@ The first message flow targets the message intermediate catch event (`MICE`) in 
 The rule above implements the `MITE` of process M1.
 An M2 process gets a new message if it waits at the `MICE` (see optional part), while a new M3 process is started due to the `MSE`.
 
-The rule below implements the `MICE` of process M2 in Groove.
+The rule below implements the `MICE` of process M2.
 It consumes the received message and moves the token to the outgoing flow of the `MICE`.
 
 ![Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/97f27a9b89ab3f21ba99ba67fe0381f5d1d65c6c/artifacts/figures/wiki/message-event-catch.svg)
