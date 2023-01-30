@@ -3,8 +3,8 @@ We use the following BPMN model to describe the Formalization of BPMN message ev
 
 ![BPMN Process with message throw and catch events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event.svg)
 
-The message intermediate throw event (MITE) has two outgoing message flows.
-The first message flow targets the message intermediate catch event (MICE) in the _process M2_, and the second message flows targets a message start event (MSE) in the _process M3_.
+The message intermediate throw event (`MITE`) has two outgoing message flows.
+The first message flow targets the message intermediate catch event (`MICE`) in the _process M2_, and the second message flows targets a message start event (`MSE`) in the _process M3_.
 
 # Example GT rules
 
@@ -21,8 +21,8 @@ However, sending each message is **optional**, meaning that if a process is not 
 
 The second rule shows how `MITE`s trigger new processes when interacting with `MSE`.
 For each receiving `MSE`, a new process snapshot with one token at each outgoing sequence flow is added.
-It is worth noting that a MITE might interact with MICEs and `MSE` _simultaneously_, as in the example BPMN model above.
-Thus, the first and second rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one MITE.
+It is worth noting that a `MITE` can interact with `MICE`s and `MSE` _simultaneously_, as in the example BPMN model above.
+Thus, the first and second rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one `MITE`.
 We only separated message throw behavior into two rule templates for presentation purposes.
 
 The third rule
