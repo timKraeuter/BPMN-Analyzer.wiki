@@ -8,6 +8,8 @@ The first message flow targets the message intermediate catch event (`MICE`) in 
 
 # Example GT rules
 
+![Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/97f27a9b89ab3f21ba99ba67fe0381f5d1d65c6c/artifacts/figures/wiki/message-event-catch.svg)
+
 # Rule Generation Template
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
