@@ -18,12 +18,10 @@ It consumes the received message and moves the token to the outgoing flow of the
 
 ![Rule to catch a message event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/97f27a9b89ab3f21ba99ba67fe0381f5d1d65c6c/artifacts/figures/wiki/message-event-catch.svg)
 
-
-
 # Rule Generation Template
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
-Sendings messages is similar to [[Send Tasks|Send Tasks]], while receiving messages is similar to [[Receive Tasks|Receive Tasks]].
+Sendings messages is similar to [[Send Task|Send Task]], while receiving messages is similar to [[Receive Task|Receive Task]].
 
 ![Rule Generation Template for Message Throw and Catch Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message_event_template.svg)
 
