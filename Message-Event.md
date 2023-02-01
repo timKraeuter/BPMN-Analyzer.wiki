@@ -33,6 +33,7 @@ However, sending each message is **optional**, meaning that if a process is not 
 The **second rule** shows how `MITE`s trigger new processes when interacting with `MSE`.
 For each receiving `MSE`, a new process snapshot with one token at each outgoing sequence flow is added.
 It is worth noting that a `MITE` can interact with `MICE`s and `MSE` _simultaneously_, as in the example BPMN model above.
+Furthermore, it can also interact with `RT`s , see [[Receive Task|Receive Task]].
 Thus, the first and second rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one `MITE`.
 We only separated message throw behavior into two rule templates for presentation purposes.
 
