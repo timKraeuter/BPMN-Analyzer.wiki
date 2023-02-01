@@ -1,22 +1,22 @@
 # Example BPMN model
 We use the following BPMN model to describe the Formalization of BPMN receive tasks (RTs).
 
-![BPMN Process with message throw and receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/receive-task.svg)
+![BPMN Process with message throw and receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task.svg)
 
 # Example GT rules
 
-![Rule to throw a message event to RTs](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/message-event-rule-RT.svg)
+![Rule to throw a message event to RTs](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event-rule-RT.svg)
 
-![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/receive-task_start_rule.svg)
+![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task_start_rule.svg)
 
-![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/receive-task_end_rule.svg)
+![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task_end_rule.svg)
 
 # Rule Generation Template
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
 Receiving messages is similar to [[Message Event|Message Event]].
 
-![Rule template for receive tasks and sending to receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT_template.svg)
+![Rule template for receive tasks and sending to receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/RT_template.svg)
 
 The **first rule** template describes how `MITE`s interact with `RT`s.
 A `MITE` deletes an incoming token and adds a token at each outgoing sequence flow.
@@ -41,17 +41,17 @@ A `RT` deletes an incoming message and moves the incoming token onto itself.
 The rule above implements the `MITE` of process M1 in Groove.
 An M2 process gets a new message if it waits at the `RT` (see the optional `exists`), while a new M3 process is started due to the instantiating `RT`.
 
-![Groove Rule to start receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT2_start.png)
+![Groove Rule to start receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/RT2_start.png)
 
 The rule above implements the start of the _RT2_, consuming an incoming message and moving the incoming token on the `RT`.
 Besides, the message consumption the rule is identical to the start rule for [[Activities|Activities]].
 In addition, the rule below ends the _RT2_.
 It is identical to end rules for [[Activities|Activities]].
 
-![Groove Rule to end receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT2_end.png)
+![Groove Rule to end receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/RT2_end.png)
 
 The rule below ends the _RT3_.
 There is no start rule for _RT3_ since the `RT` has no incoming sequence flows and is specified as _instantiating_.
 As you can see in the first rule above, for the `MITE`, a new process instance of M3 with a token at _RT3_ is created.
 
-![Groove Rule to end receive task RT3](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT3_end.png)
+![Groove Rule to end receive task RT3](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/RT3_end.png)
