@@ -5,14 +5,24 @@ We use the following BPMN model to describe the Formalization of BPMN receive ta
 
 The message intermediate throw event (`MITE`) has two outgoing message flows.
 The first message flow targets the receive task (`RT`) in the _process M2_, and the second message flows targets an instantiating `RT` in the _process M3_.
+The behavior of `RT`s is very similar to message events, see [[Message Event|Message Event]].
 
 # Example GT rules
 
 ![Rule to throw a message event to RTs](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event-rule-RT.svg)
 
+The rule above implements the `MITE` of process M1.
+An M2 process gets a new message if it waits at the `RT` (see optional part), while a new M3 process is started due to the instantiating `RT`.
+
+The rule below implements the start of the `RT` of process M2.
+It consumes the received message and moves the token onto the `RT`.
+
 ![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task_start_rule.svg)
 
-![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task_end_rule.svg)
+The rule below ends the `RT`.
+It is identical to the [[Activities|Activities]] end rule.
+
+![Rule to end a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task_end_rule.svg)
 
 # Rule Generation Template
 
