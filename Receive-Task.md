@@ -12,7 +12,23 @@ We use the following BPMN model to describe the Formalization of BPMN receive ta
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
 Receiving messages is similar to [[Message Event|Message Event]].
 
-![Rule for receive tasks and sending to receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT_template.svg)
+![Rule template for receive tasks and sending to receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT_template.svg)
+
+The **first rule** template describes how `MITE`s interact with `RT`s.
+A `MITE` deletes an incoming token and adds a token at each outgoing sequence flow.
+In addition, it sends one message to each waiting process by adding it to the incoming messages of the process.
+However, sending each message is **optional**, meaning that if a process is not ready to consume a message immediately, the message is not added.
+
+The **second rule** shows how `MITE`s trigger new processes when interacting with `RT`s that are _instantiating_.
+For each `RT`, a new process snapshot with one token at each outgoing sequence flow is added.
+It is worth noting that a `MITE` can interact with `RT`s, instantiating `RT`s _simultaneously_, as in the example BPMN model above.
+Furthermore, it can also interact with `MICE` and `MT`, see [[Message Event|Message Event]].
+Thus, the corresponding rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one `MITE`.
+We only separated message throw behavior into multiple rule templates for presentation purposes.
+
+The **third rule** shows how instantiating `RT`s are triggered by incoming messages.
+Thus, one rule is generated for each incoming message flow.
+A `MICE` deletes an incoming message and token while adding a token at each outgoing sequence flow.
 
 # Example GT rules in Groove
 
