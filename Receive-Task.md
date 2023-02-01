@@ -7,7 +7,9 @@ We use the following BPMN model to describe the Formalization of BPMN receive ta
 
 ![Rule to throw a message event to RTs](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/message-event-rule-RT.svg)
 
-![Rule to start a RTs](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/receive-task_start_rule.svg)
+![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/receive-task_start_rule.svg)
+
+![Rule to start a RT](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/3e193658a155c2f8e861058ca6b728adbe874185/artifacts/figures/wiki/receive-task_end_rule.svg)
 
 # Rule Generation Template
 
