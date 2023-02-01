@@ -23,6 +23,7 @@ It consumes the received message and moves the token to the outgoing flow of the
 # Rule Generation Template
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
+Sendings messages is similar to [[Send Tasks|Send Tasks]], while receiving messages is similar to [[Receive Tasks|Receive Tasks]].
 
 ![Rule Generation Template for Message Throw and Catch Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message_event_template.svg)
 
