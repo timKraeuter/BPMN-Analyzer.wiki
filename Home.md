@@ -6,7 +6,10 @@ However, the informal description of the BPMN execution semantics leads to diffe
 of BPMN constructs and difficulties in checking behavioral properties.
 Thus, we propose a formalization that, compared to other approaches, covers
 most of the BPMN features.
-The following figure gives an overview of the supported BPMN features and is compared to other approaches in the [next section](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki#feature-support-comparison).
+The following figure gives an overview of the supported BPMN features and is compared to other
+approaches in
+the [next section](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki#feature-support-comparison)
+.
 
 ![Overview of the supported BPMN features](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/feature-overview.svg)
 
@@ -29,7 +32,7 @@ represent the structure of BPMN process models.
 | [Start event instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event) | X            | X             | X          | X         |
 | Exclusive event-based gateway instantiation                                                                  | X            |               |            | X         |
 | Parallel event-based gateway instantiation                                                                   |              |               |            |           |
-| [Receive task instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Receive-Task)                                                                                   |              |               |            | X         |
+| [Receive task instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Receive-Task)       |              |               |            | X         |
 | [Normal process completion](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event) | X            | X             | X          | X         |
 | _Activities_                                                                                                 |              |               |            |           |
 | [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)                           | X            | X             | X          | X         |
