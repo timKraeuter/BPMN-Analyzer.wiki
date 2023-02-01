@@ -27,4 +27,8 @@ It is identical to end rules for [[Activities|Activities]].
 
 ![Groove Rule to end receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT2_end.png)
 
+The rule below ends the _RT3_.
+There is no start rule for _RT3_ since the `RT` has no incoming sequence flows and is specified as _instantiating_.
+As you can see in the first rule above, for the `MITE`, a new process instance of M3 with a token at _RT3_ is created.
+
 ![Groove Rule to end receive task RT3](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT3_end.png)
