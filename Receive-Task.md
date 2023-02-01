@@ -26,9 +26,9 @@ Furthermore, it can also interact with `MICE` and `MT`, see [[Message Event|Mess
 Thus, the corresponding rule generation templates can be mixed, i.e., messages can be sent and processes instantiated by one `MITE`.
 We only separated message throw behavior into multiple rule templates for presentation purposes.
 
-The **third rule** shows how instantiating `RT`s are triggered by incoming messages.
+The **third rule** shows how `RT`s are triggered by incoming messages.
 Thus, one rule is generated for each incoming message flow.
-A `MICE` deletes an incoming message and token while adding a token at each outgoing sequence flow.
+A `RT` deletes an incoming message and moves the incoming token onto itself.
 
 # Example GT rules in Groove
 
