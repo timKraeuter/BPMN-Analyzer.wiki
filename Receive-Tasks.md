@@ -9,6 +9,9 @@ We use the following BPMN model to describe the Formalization of BPMN receive ta
 
 # Rule Generation Template
 
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
+Receiving messages is similar to [[Message Events|Message Events]].
+
 ![Rule for receive tasks and sending to receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT_template.svg)
 
 # Example GT rules in Groove
