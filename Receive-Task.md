@@ -3,6 +3,9 @@ We use the following BPMN model to describe the Formalization of BPMN receive ta
 
 ![BPMN Process with message throw and receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/receive-task.svg)
 
+The message intermediate throw event (`MITE`) has two outgoing message flows.
+The first message flow targets the receive task (`RT`) in the _process M2_, and the second message flows targets an instantiating `RT` in the _process M3_.
+
 # Example GT rules
 
 ![Rule to throw a message event to RTs](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/message-event-rule-RT.svg)
