@@ -1,0 +1,30 @@
+# Example BPMN model
+We use the following BPMN model to describe the Formalization of BPMN receive tasks (RTs).
+
+![BPMN Process with message throw and receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/receive-task.svg)
+
+# Example GT rules
+
+
+
+# Rule Generation Template
+
+
+
+# Example GT rules in Groove
+
+![Groove Rule to throw a message event to receive tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/message_throw_RT.png)
+
+The rule above implements the `MITE` of process M1 in Groove.
+An M2 process gets a new message if it waits at the `RT` (see the optional `exists`), while a new M3 process is started due to the instantiating `RT`.
+
+![Groove Rule to start receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT2_start.png)
+
+The rule above implements the start of the _RT2_, consuming an incoming message and moving the incoming token on the `RT`.
+Besides, the message consumption the rule is identical to the start rule for [[Activities|Activities]].
+In addition, the rule below ends the _RT2_.
+It is identical to end rules for [[Activities|Activities]].
+
+![Groove Rule to end receive task RT2](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT2_end.png)
+
+![Groove Rule to end receive task RT3](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/b661962ac33e9be737ab8689cdfd04afb1e8398f/artifacts/figures/wiki/RT3_end.png)
