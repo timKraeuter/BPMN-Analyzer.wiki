@@ -17,7 +17,7 @@ All other parts of the given BPMN process model are not shown.
 # Rule Generation Template
 
 Tokens on start events are deleted by start event rules, while one token for each outgoing sequence flow is added.
-If a start event has more than one outgoing sequence flow, it creates one token for each of them.
+If a start event has more than one outgoing sequence flow, it creates one token for each.
 Initially, the tokens on the start events are given by the start graph of the graph transformation system.
 
 ![Rule Generation Template for Start and End Events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_and_end_template.svg)
