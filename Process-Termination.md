@@ -4,4 +4,4 @@ The following graph transformation rule implements process termination in Groove
 
 The rule is called **Terminate** and is automatically added during graph grammar generation. The dashed red borders mark parts of negative application conditions, grey parts remain untouched, blue parts are deleted, and green parts are added.
 
-Deleting all messages while terminating a process (see forAll quantification) is a safeguard to avoid infinite state spaces.
+Deleting all messages while terminating a process (see _forAll_ quantification) is a safeguard to avoid infinite state spaces.
