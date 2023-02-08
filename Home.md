@@ -25,6 +25,9 @@ represent the structure of BPMN process models.
 
 # Feature support comparison
 
+Below, you can find a table comparing the supported BPMN features of **Van Gorp [1]** and **Corradini [2]** to our work (adopted from [1]).
+Furthermore, we have implemented a comprehensive [test suite](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Test-Suite) to test our implementation of the BPMN features.
+
 | Feature                                                                                                      | Van Gorp [1] | Corradini [2] | Houhou [3] | This work |
 |--------------------------------------------------------------------------------------------------------------|--------------|---------------|------------|-----------|
 |                                                                                                              |              |               |            |           |
