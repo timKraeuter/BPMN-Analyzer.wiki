@@ -1,5 +1,5 @@
 # Example BPMN model
-We use the following BPMN model to describe the Formalization of BPMN terminate end events.
+We use the following BPMN model to describe the Formalization of BPMN `terminate end events.
 
 ![BPMN Process with a terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event.svg)
 
@@ -11,5 +11,11 @@ We use the following BPMN model to describe the Formalization of BPMN terminate 
 
 
 
-# Example GT rules in Groove
+# Example GT rule in Groove
 
+![Groove Rule for the terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_ende_event_groove_rule.svg)
+
+The rule above implements the `terminate end event` in the example BPMN model in Groove.
+The upper part of the rule consumes an incoming token and terminates the process.
+Furthermore, all other tokens are deleted using a `forAll` quantifier.
+The lower part of the rule in the orange rectangle terminates all subprocesses, meaning deleting them and any of their tokens and messages using `forAll` quantifiers.
