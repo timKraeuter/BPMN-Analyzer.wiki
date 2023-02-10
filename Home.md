@@ -62,7 +62,7 @@ Furthermore, we have implemented a comprehensive [test suite](https://github.com
 | [Link Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)                        | X            |               |            | X         |
 | Signal Events                                                                                                | X            |               |            | X         |
 | Multiple Events                                                                                              |              |               |            |           |
-| Terminate Events                                                                                             | X            | X             | X          | X         |
+| [Terminate Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Terminate-End-Event)                                                                                             | X            | X             | X          | X         |
 | Boundary Events                                                                                              | X            |               | X          | X         |
 | Event subprocess                                                                                             |              |               |            | X         |
 
