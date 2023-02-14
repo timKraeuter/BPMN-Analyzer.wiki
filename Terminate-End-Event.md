@@ -5,7 +5,7 @@ We use the following BPMN model to describe the Formalization of BPMN `terminate
 
 # Example GT rules
 
-
+![Rule to trigger the terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event_rule.svg)
 
 # Rule Generation Template
 
