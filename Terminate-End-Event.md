@@ -9,7 +9,7 @@ We use the following BPMN model to describe the Formalization of BPMN `terminate
 
 The rule above implements the `terminate end event` by consuming an incoming token and terminating the process.
 In addition, all other tokens are deleted, and all subprocesses are terminated, which is currently not shown in the figure.
-Check the groove rule below to see how we implemented this using universal quantifiers.
+Check the groove rule [below](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Terminate-End-Event#example-gt-rule-in-groove) to see how we implemented this using universal quantifiers.
 
 # Rule Generation Template
 
