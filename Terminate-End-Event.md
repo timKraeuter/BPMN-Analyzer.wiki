@@ -7,6 +7,10 @@ We use the following BPMN model to describe the Formalization of BPMN `terminate
 
 ![Rule to trigger the terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event_rule.svg)
 
+The rule above implements the `terminate end event` by consuming an incoming token and terminating the process.
+In addition, all other tokens are deleted, and all subprocesses are terminated, which is currently not shown in the figure.
+Check the groove rule below to see how we implemented this using universal quantifiers.
+
 # Rule Generation Template
 
 
