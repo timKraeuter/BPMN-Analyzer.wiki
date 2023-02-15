@@ -1,5 +1,5 @@
 # Example BPMN models
-We use the following two BPMN models to describe the Formalization of BPMN Subprocesses (either embedded or referenced in call activities).
+We use the following two BPMN models to describe the formalization of BPMN `subprocess`es (either embedded or referenced in call activities).
 
 ## Subprocess with a start event
 
