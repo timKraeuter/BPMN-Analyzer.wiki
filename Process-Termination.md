@@ -1,4 +1,4 @@
-The following graph transformation rule implements process termination in Groove:
+The following graph transformation rule implements `process termination` in Groove:
 
 ![Groove Rule to terminate processes without tokens](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/Terminate.png)
 
