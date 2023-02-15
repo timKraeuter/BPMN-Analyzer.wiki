@@ -1,5 +1,5 @@
 # Example BPMN model
-We use the following BPMN model to describe the Formalization of BPMN activities.
+We use the following BPMN model to describe the formalization of BPMN activities.
 
 
 
