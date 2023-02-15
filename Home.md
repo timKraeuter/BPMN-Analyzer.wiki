@@ -47,14 +47,14 @@ to test our implementation of the BPMN features.
 | Loop activity                                                                                                | X            |               |            |           |
 | Multiple instance activity                                                                                   |              |               |            |           |
 | _Gateways_                                                                                                   |              |               |            |           |
-| [Parallel Gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Parallel-Gateway)             | X            | X             | X          | X         |
+| [Parallel gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Parallel-Gateway)             | X            | X             | X          | X         |
 | [Exclusive gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Exclusive-Gateway)           | X            | X             | X          | X         |
 | Inclusive gateway (split)                                                                                    | X            | X             | X          | X         |
 | Inclusive gateway (merge)                                                                                    | X            |               | X          | X         |
 | Event-based gateway                                                                                          |              | X             | X          | X         |
 | Complex gateway                                                                                              |              |               |            |           |
 | _Events_                                                                                                     |              |               |            |           |
-| [None Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)               | X            | X             | X          | X         |
+| [None events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event)               | X            | X             | X          | X         |
 | [Message events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Message-Event)                  | X            | X             | X          | X         |
 | Timer Events                                                                                                 |              |               | X          |           |
 | Escalation Events                                                                                            |              |               |            | X         |
@@ -62,10 +62,10 @@ to test our implementation of the BPMN features.
 | Cancel Events                                                                                                | X            |               |            |           |
 | Compensation Events                                                                                          | X            |               |            |           |
 | Conditional Events                                                                                           |              |               |            |           |
-| [Link Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)                        | X            |               |            | X         |
+| [Link events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)                        | X            |               |            | X         |
 | Signal Events                                                                                                | X            |               |            | X         |
 | Multiple Events                                                                                              |              |               |            |           |
-| [Terminate Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Terminate-End-Event)          | X            | X             | X          | X         |
+| [Terminate events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Terminate-End-Event)          | X            | X             | X          | X         |
 | Boundary Events                                                                                              | X            |               | X          | X         |
 | Event subprocess                                                                                             |              |               |            | X         |
 
