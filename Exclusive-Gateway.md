@@ -1,5 +1,5 @@
 # Example BPMN model
-We use the following BPMN model to describe the Formalization of BPMN activities.
+We use the following BPMN model to describe the formalization of BPMN `exclusive gateway`s.
 
 ![BPMN process with an exclusive gateway followed by two tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/exclusive-gateway.svg)
 
