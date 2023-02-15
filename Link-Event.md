@@ -1,5 +1,5 @@
 # Example BPMN model
-We use the following BPMN model to describe the Formalization of BPMN link events.
+We use the following BPMN model to describe the formalization of BPMN `link event`s.
 
 ![BPMN Process with link events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/link-event.svg)
 
