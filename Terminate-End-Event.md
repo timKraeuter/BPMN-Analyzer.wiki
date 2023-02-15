@@ -13,7 +13,15 @@ Check the groove rule [below](https://github.com/timKraeuter/Rewrite_Rule_Genera
 
 # Rule Generation Template
 
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
 
+![Rule Generation Template for terminate end events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event_template.svg)
+
+
+Rules for `terminate end event`s are generated following the schema shown in the rule generation template above.
+One rule is generated for each incoming sequence flow which terminated the process and deletes an incoming token.
+In addition, all other tokens are deleted, and all subprocesses are terminated, which is currently not shown in the figure.
+Check the groove rule [below](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Terminate-End-Event#example-gt-rule-in-groove) to see how we implemented this using universal quantifiers.
 
 # Example GT rule in Groove
 
