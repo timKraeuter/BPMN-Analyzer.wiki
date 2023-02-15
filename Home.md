@@ -41,8 +41,8 @@ to test our implementation of the BPMN features.
 | [Receive task instantiation](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Receive-Task)       |              |               |            | X         |
 | [Normal process completion](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Start-and-End-Event) | X            | X             | X          | X         |
 | _Activities_                                                                                                 |              |               |            |           |
-| [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activities)                           | X            | X             | X          | X         |
-| [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocesses)                       | X            |               | X          | X         |
+| [Activity](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Activity)                           | X            | X             | X          | X         |
+| [Subprocess](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Subprocess)                       | X            |               | X          | X         |
 | Ad-hoc subprocesses                                                                                          |              |               |            |           |
 | Loop activity                                                                                                | X            |               |            |           |
 | Multiple instance activity                                                                                   |              |               |            |           |
