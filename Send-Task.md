@@ -13,3 +13,10 @@ We use the following BPMN model to describe the formalization of BPMN `send task
 
 # Example GT rules in Groove
 
+![Groove Rule to start a send task](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/send_start_groove_rule.png)
+
+The rule above implements the start of the `ST` _Send_1_ in Groove by moving a token from an incoming sequence flow onto the task.
+
+The rule below implements the end of the `ST` _Send_1_ in Groove by moving the token out from the task and optionally sending a message to process _p2_ if it is waiting (see optional `exists` quantifier).
+
+![Groove Rule to end a send task](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/send_end_groove_rule.png)
