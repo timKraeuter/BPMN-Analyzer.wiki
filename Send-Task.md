@@ -9,7 +9,10 @@ We use the following BPMN model to describe the formalization of BPMN `send task
 
 # Rule Generation Template
 
+The message sending of `ST`s is similar to [[message events|Message Event]] and is explained there in full detail.
+The rule generation template below only shows how `ST`s interact with `MICE`.
 
+![Rule Generation Template for send tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/send_task_template.svg)
 
 # Example GT rules in Groove
 
