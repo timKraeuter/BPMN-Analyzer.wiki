@@ -7,7 +7,7 @@ We use the following BPMN model to describe the formalization of BPMN `send task
 
 ![Start of the send task rule](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/send_task_start_rule.svg)
 
-An example rule to start a send task is shown above, while the rule below shows the ending of a send task, which leads to a message creation.
+An example rule to start a `ST` is shown above, while the rule below shows the ending of a `ST`, which leads to a sent message.
 
 ![End of the send task rule](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/send_task_end_rule.svg)
 
