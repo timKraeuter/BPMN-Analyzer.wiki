@@ -10,7 +10,7 @@ We use the following BPMN model to describe the formalization of BPMN `event-bas
 
 # Rule Generation Template
 
-
+![Rule template to start a event based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/event-based-gateway_template.svg)
 
 # Example GT rules in Groove
 
