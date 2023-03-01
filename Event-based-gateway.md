@@ -5,7 +5,7 @@ We use the following BPMN model to describe the formalization of BPMN `event-bas
 
 # Example GT rules
 
-![Rule to start the event based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/eventg_rule.svg)
+[![Rule to start the event based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/eventg_rule.svg)](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/models/event-based-gateway.bpmn)
 
 
 # Rule Generation Template
