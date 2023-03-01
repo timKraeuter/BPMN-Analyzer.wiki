@@ -3,13 +3,13 @@ We use the following two BPMN models to describe the formalization of BPMN `subp
 
 ## Subprocess with a start event
 
-![BPMN process with a subprocess (including a start event)](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess.svg)
+![BPMN process with a subprocess (including a start event)](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess.svg)
 
 The model above is a normal subprocess including _start event_, while the model below does not have a _start event_.
 
 ## Subprocess without a start event
 
-![BPMN process with a subprocess (without a start event)](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess-no-start-event.svg)
+![BPMN process with a subprocess (without a start event)](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess-no-start-event.svg)
 
 If there is no start event in the subprocess, all activities and gateways (except Event-based gateways) **without** incoming sequence flows will receive a token when the subprocess starts.
 
@@ -17,7 +17,7 @@ If there is no start event in the subprocess, all activities and gateways (excep
 
 ## Subprocess with a start event
 
-![Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule.svg)
+![Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess_rule.svg)
 
 
 The rule above starts the _Subprocess A_, while the rule below deletes the terminated _Subprocess A_.
@@ -25,11 +25,11 @@ Subprocess termination is implemented using a generic rule (see [[Process Termin
 The rules only show the parts of the BPMN process model affected by the rule application.
 All other parts of the given BPMN process model are not shown for better presentation.
 
-![Rule to delete a terminated subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_end.svg)
+![Rule to delete a terminated subprocess](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess_rule_end.svg)
 
 ## Subprocess without a start event
 
-![Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_rule_no_start_event.svg)
+![Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess_rule_no_start_event.svg)
 
 The rule above starts the _Subprocess B_. Since the subprocess does not have start events, a token will be added to each Activity and parallel or exclusive Gateway **without** incoming sequence flows.
 
@@ -37,7 +37,7 @@ The rule above starts the _Subprocess B_. Since the subprocess does not have sta
 
 ## Subprocess with a start event
 
-![Rule Generation Template for Subprocesses with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_template.svg)
+![Rule Generation Template for Subprocesses with a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess_template.svg)
 
 Subprocess execution is similar to activity execution.
 The upper template generates one rule for each incoming sequence flow.
@@ -47,7 +47,7 @@ A generic rule terminates subprocesses (see [[Process Termination|Process Termin
 
 ## Subprocess without a start event
 
-![Rule Generation Template for Subprocesses without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/subprocess_template_no_start_event.svg)
+![Rule Generation Template for Subprocesses without a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/subprocess_template_no_start_event.svg)
 
 The rule generation without start events is similar, except that we add a token to every activity and gateway without incoming sequence flows instead of start events.
 The rule to delete a terminated process snapshot is also generated but remains unchanged.
@@ -56,16 +56,16 @@ The rule to delete a terminated process snapshot is also generated but remains u
 
 ## Subprocess with a start event
 
-![Groove Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess.png)
+![Groove Rule to start a subprocess with a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_subprocess.png)
 
 Above, you can see the Groove rule to start the subprocess.
 Below, you can see the Groove rule to delete the terminated subprocess.
 
-![Groove Rule to delete a terminated subprocess](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_subprocess.png)
+![Groove Rule to delete a terminated subprocess](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/end_subprocess.png)
 
 ## Subprocess without a start event
 
-![Groove Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_subprocess_no_start_event.png)
+![Groove Rule to start a subprocess without a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_subprocess_no_start_event.png)
 
 Above, you can see the Groove rule to start the subprocess without a start event.
 Activity A and the gateways e1 and p1 get tokens since they do not have incoming sequence flows.

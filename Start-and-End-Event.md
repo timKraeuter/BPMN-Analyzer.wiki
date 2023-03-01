@@ -1,18 +1,18 @@
 # Example BPMN model
 We use the following BPMN model to describe the formalization of BPMN `start` and `end event`s.
 
-![BPMN Process with only a start and end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start-and-end-event.svg)
+![BPMN Process with only a start and end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start-and-end-event.svg)
 
 # Example GT rules
 
-![Rule for a start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_rule.svg)
+![Rule for a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_rule.svg)
 
 The rule above triggers the start event.
 The rule below triggers the end event.
 The rules only show the parts of the BPMN process model affected by the rule application.
 All other parts of the given BPMN process model are not shown.
 
-![Rule for an end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_rule.svg)
+![Rule for an end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/end_rule.svg)
 
 # Rule Generation Template
 
@@ -28,9 +28,9 @@ A generic rule terminates processes (see [[Process Termination|Process Terminati
 
 # Example GT rules in Groove
 
-![Groove Rule for the start event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/start_rule.png)
+![Groove Rule for the start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_rule.png)
 
 Above, you can see the Groove rule for start event.
 The Groove rule for the end event is shown below.
 
-![Groove Rule for the end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/end_rule.png)
+![Groove Rule for the end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/end_rule.png)

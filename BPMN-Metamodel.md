@@ -1,7 +1,7 @@
 We are using a simplified BPMN metamodel to explain our approach. The metamodel is shown below.
 It describes how BPMN process models are structured, but we used a different model for the execution (see [[BPMN Execution Type Graph|BPMN Execution Type Graph]]).
 
-![Simplified BPMN Metamodel](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/bpmn-metamodel.svg)
+![Simplified BPMN Metamodel](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/bpmn-metamodel.svg)
 
 A BPMN process model is represented by a `Collaboration` that has `participants`
 and `MessageFlow`s between `InteractionNode`s.

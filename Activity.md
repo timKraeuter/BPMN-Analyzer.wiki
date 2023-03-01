@@ -1,17 +1,17 @@
 # Example BPMN model
 We use the following BPMN model to describe the formalization of BPMN `activities`.
 
-![BPMN Process with two tasks](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks.svg)
+![BPMN Process with two tasks](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/sequential-tasks.svg)
 
 # Example GT rules
 
-![Rule to start Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks_start.svg)
+![Rule to start Activity A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/sequential-tasks_start.svg)
 
 The rule above starts _Activity A_, while the rule below ends _Activity A_.
 The rules only show the parts of the BPMN process model affected by the rule application.
 All other parts of the given BPMN process model are not shown.
 
-![Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/sequential-tasks_end.svg)
+![Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/sequential-tasks_end.svg)
 
 Furthermore, the rules only match tokens with certain positions, not the structure of the given BPMN process model (as seen in the Groove rules below).
 This keeps the graphs as small as possible during rewriting, leading to faster rule matching.
@@ -20,7 +20,7 @@ This keeps the graphs as small as possible during rewriting, leading to faster r
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
 
-![Rule Generation Template for Activities](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/activity_template.svg)
+![Rule Generation Template for Activities](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/activity_template.svg)
 
 Rules for activities are generated following the schema shown in the rule generation template above.
 One rule is generated for each incoming sequence flow to start the activity by deleting an incoming token.
@@ -28,8 +28,8 @@ Furthermore, one rule is generated to end the activity by deleting its token and
 
 # Example GT rules in Groove
 
-![Groove Rule to start Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/A_start.png)
+![Groove Rule to start Activity A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/A_start.png)
 
-![Groove Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/A_end.png)
+![Groove Rule to end Activity A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/A_end.png)
 
 The example rules above implement _Activity A_ in Groove. The first rule starts the activity, while the second rule ends the activity.

@@ -1,11 +1,11 @@
 # Example BPMN model
 We use the following BPMN model to describe the formalization of BPMN `terminate end event`s.
 
-![BPMN Process with a terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event.svg)
+![BPMN Process with a terminate end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_end_event.svg)
 
 # Example GT rules
 
-![Rule to trigger the terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event_rule.svg)
+![Rule to trigger the terminate end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_end_event_rule.svg)
 
 The rule above implements the `terminate end event` by consuming an incoming token and terminating the process.
 In addition, all other tokens are deleted, and all subprocesses are terminated, which is currently not shown in the figure.
@@ -15,7 +15,7 @@ Check the groove rule [below](https://github.com/timKraeuter/Rewrite_Rule_Genera
 
 The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
 
-![Rule Generation Template for terminate end events](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_end_event_template.svg)
+![Rule Generation Template for terminate end events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_end_event_template.svg)
 
 
 Rules for `terminate end event`s are generated following the schema shown in the rule generation template above.
@@ -25,7 +25,7 @@ Check the groove rule [below](https://github.com/timKraeuter/Rewrite_Rule_Genera
 
 # Example GT rule in Groove
 
-![Groove Rule for the terminate end event](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/terminate_ende_event_groove_rule.svg)
+![Groove Rule for the terminate end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_ende_event_groove_rule.svg)
 
 The rule above implements the `terminate end event` in the example BPMN model in Groove.
 The upper part of the rule consumes an incoming token and terminates the process.

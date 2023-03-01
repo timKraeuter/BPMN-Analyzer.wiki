@@ -11,7 +11,7 @@ approaches in
 the [next section](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki#feature-support-comparison)
 .
 
-![Overview of the supported BPMN features](https://raw.githubusercontent.com/timKraeuter/Towards-behavioral-consistency-in-multi-modeling/main/artifacts/figures/wiki/feature-overview.svg)
+![Overview of the supported BPMN features](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/feature-overview.svg)
 
 In this wiki, we will explain our formalization using **graph-transformation systems**.
 Concretely, we are using [Groove](https://groove.ewi.utwente.nl/) to run the graph transformation
