@@ -29,3 +29,6 @@ Similarly, all other rules are adopted. You can download the BPMN model above an
 ![Groove rule to start the event based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/eventg_groove_rule.png)
 
 The example rules above implement the _event-based gateway eventG_ in Groove.
+The rule below shows the implementation of the `MICE` r_msg1, which changed due to being located after the event-based gateway.
+
+![Groove rule to catch a message after an event-based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/ev_gateway_message_catch_groove.png)
