@@ -14,8 +14,10 @@ We use the following BPMN model to describe the formalization of BPMN `event-bas
 
 Event-based gateways are implemented by the simple rule generation template above.
 The key to implementing event-based gateways is to change the rule generation for flow nodes connected by outgoing sequence flows.
+
 For example, the message intermediate catch event (`MICE`) generation will be adopted (see [[Message Event|Message Event]]).
-Instead of consuming a token located at the incoming sequence flow, the rule will consume a token located at the event-based gateway.
+Instead of consuming a token at the incoming sequence flow, the rule will consume a token at the event-based gateway.
+Similarly, all other rules are adopted. You can download the BPMN model above and run the generation [here](https://bpmnanalyzer.whitefield-c9fed487.northeurope.azurecontainerapps.io/).
 
 # Example GT rules in Groove
 
