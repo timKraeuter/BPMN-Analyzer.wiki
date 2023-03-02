@@ -18,6 +18,19 @@ Generally, we agree with Camunda that inclusive gateways should be avoided when 
 
 # Example GT rules in Groove
 
+The three following rules implement the three possible scenarios of token creations by the inclusive gateway.
+The decision taken for a certain scenario is recorded in a new decision object such that it can be reused when merging.
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision1_groove.png)
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision2_groove.png)
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision3_groove.png)
+
+The rule below shows the merge rule for the split rule shown directly above.
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision3_merge_groove.png)
+
 # References
 
 [[1]](https://doi.org/10.1016/j.is.2021.101934): Flavio Corradini, Chiara Muzi, Barbara Re, Lorenzo Rossi, and Francesco Tiezzi.
