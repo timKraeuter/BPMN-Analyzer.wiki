@@ -3,6 +3,9 @@ We use the following BPMN model to describe the formalization of BPMN `inclusive
 
 ![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/inclusive_gateway.svg)
 
+Currently, our implementation only covers well-formed BPMN models with two corresponding inclusive gateways, as in the example model.
+Other problematic situations lead to much more involved and slower-running implementations or other restrictions on the models (see [1]).
+Generally, we agree with Camunda that inclusive gateways should be avoided when modeling BPMN models (see the explanation and better alternative [here](https://github.com/bpmn-io/bpmnlint/blob/master/docs/rules/no-inclusive-gateway.md)).
 
 # Example GT rules
 
