@@ -7,8 +7,12 @@ We use the following BPMN model to describe the formalization of BPMN `event-bas
 # Example GT rules
 ![Rule to start the event-based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/eventg_rule.svg)
 
+The rule above starts the event-based gateway by moving an incoming token on the gateway.
+More is not needed to implement the event-based gateway since we change the rules for subsequent flow nodes (see explanation below).
 
 # Rule Generation Template
+
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
 
 ![Rule template to start a event based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/event-based-gateway_template.svg)
 
