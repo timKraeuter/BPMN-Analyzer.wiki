@@ -27,3 +27,5 @@ Similarly, all other rules are adopted. You can download the BPMN model above an
 
 
 ![Groove rule to start the event based gateway](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/eventg_groove_rule.png)
+
+The example rules above implement the _event-based gateway eventG_ in Groove.
