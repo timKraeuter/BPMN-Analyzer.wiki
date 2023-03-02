@@ -28,6 +28,7 @@ The decision taken for a certain scenario is recorded in a new decision object s
 ![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision3_groove.png)
 
 The rule below shows the merge rule for the split rule shown directly above.
+Equivalent split rules exist for the other two scenarios which consume the corresponding decisions.
 
 ![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision3_merge_groove.png)
 
