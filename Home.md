@@ -49,8 +49,8 @@ to test our implementation of the BPMN features.
 | _Gateways_                                                                                                   |              |               |            |           |
 | [Parallel gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Parallel-Gateway)             | X            | X             | X          | X         |
 | [Exclusive gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Exclusive-Gateway)           | X            | X             | X          | X         |
-| Inclusive gateway (split)                                                                                    | X            | X             | X          | X         |
-| Inclusive gateway (merge)                                                                                    | X            |               | X          | X         |
+| [Inclusive gateway (split)](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Inclusive-Gateway)                                                                                    | X            | X             | X          | X         |
+| [Inclusive gateway (merge)](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Inclusive-Gateway)                                                                                    | X            |               | X          | X         |
 | [Event-based gateway](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Event-based-gateway)       |              | X             | X          | X         |
 | Complex gateway                                                                                              |              |               |            |           |
 | _Events_                                                                                                     |              |               |            |           |
