@@ -1,6 +1,7 @@
 # Example BPMN model
-We use the following BPMN model to describe the formalization of BPMN activities.
+We use the following BPMN model to describe the formalization of BPMN `inclusive gateway`s.
 
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/inclusive_gateway.svg)
 
 
 # Example GT rules
