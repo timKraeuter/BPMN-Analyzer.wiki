@@ -69,6 +69,8 @@ to test our implementation of the BPMN features.
 | Boundary Events                                                                                              | X            |               | X          | X         |
 | Event subprocess                                                                                             |              |               |            | X         |
 
+# References
+
 [1]: Van Gorp, P., Dijkman, R.: A visual token-based formalization of BPMN 2.0 based on in-place
 transformations. Information and Software Technology 55(2), 365–394 (Feb
 2013). https://doi.org/10.1016/j.infsof.2012.08.014
