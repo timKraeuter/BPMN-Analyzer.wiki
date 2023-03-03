@@ -33,7 +33,19 @@ We still advise against using inclusive gateways due to their complex nature.
 
 # Rule Generation Template
 
+The formulas in the rule generation templates use the [[BPMN Metamodel|BPMN Metamodel]].
+
 ![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/iG_rule_template.svg)
+
+The rule generation templates show the split and merge semantics separately. Since all models are well-formed, an inclusive gateway cannot split and merge simultaneously.
+
+An inclusive **split** gateway can add tokens to any combination of outgoing flows (see powerset of outgoing flows).
+The decision of which sequence flows got tokens is recorded in the yellow decision object.
+
+Similarly, the corresponding **merge** gateway must be able to consume tokens in any combination of incoming sequence flows if the right decision object is present.
+Thus, each incoming sequence flow is traced back to the outgoing sequence flow of the inclusive split gateway. The function c implements this and only works due to well-formed process models.
+
+The semantics is best understood by consulting the examples in the other sections.
 
 # Example GT rules in Groove
 
