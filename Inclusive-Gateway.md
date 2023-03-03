@@ -15,6 +15,17 @@ We extend the typegraph to implement inclusive gateways by adding the type decis
 # Example GT rules
 
 
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a.svg)
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab.svg)
+
+The two rules above show the inclusive gateway split behavior, while the two below show the corresponding merge behavior.
+Another split/merge behavior is just creating/consuming a token before/after activity B but is not shown here.
+There is always a corresponding merge gateway for a split gateway due to the well-formed requirement mentioned earlier.
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge.svg)
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_merge.svg)
 
 # Rule Generation Template
 
