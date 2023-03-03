@@ -24,7 +24,7 @@ Another split/merge behavior is just creating/consuming a token before/after act
 There is always a corresponding merge gateway for a split gateway due to the well-formed requirement mentioned earlier.
 
 The advantage of creating decision nodes is that we can locally decide the merge behavior by inspecting tokens and the given decision.
-This is more performant than checking if a merge is allowed globally (see [1]).
+This is more performant than checking if a merge is allowed globally (see [[1]](https://doi.org/10.1016/j.is.2021.101934)).
 We still advise against using inclusive gateways due to their complex nature.
 
 ![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge.svg)
