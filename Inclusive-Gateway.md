@@ -37,19 +37,19 @@ We still advise against using inclusive gateways due to their complex nature.
 
 # Example GT rules in Groove
 
-The three following rules implement the three possible scenarios of token creations by the inclusive gateway.
+The three following rules implement the three possible scenarios of token creation by the inclusive gateway.
 The decision taken for a certain scenario is recorded in a new decision object such that it can be reused when merging.
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision1_groove.png)
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_groove.png)
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision2_groove.png)
-
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision3_groove.png)
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_groove.png)
 
 The rule below shows the merge rule for the split rule shown directly above.
-Equivalent split rules exist for the other two scenarios which consume the corresponding decisions.
+An equivalent split/merge rule exists for the B scenario, which consumes the corresponding decision.
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision3_merge_groove.png)
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge_groove.png)
+
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_merge_groove.png)
 
 # References
 
