@@ -15,9 +15,9 @@ We extend the typegraph to implement inclusive gateways by adding the type decis
 # Example GT rules
 
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a.svg)
+![BPMN rule to split an inclusive gateway variant A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a.svg)
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab.svg)
+![BPMN rule to split an inclusive gateway variant AB](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab.svg)
 
 The two rules above show the inclusive gateway split behavior, while the two below show the corresponding merge behavior.
 Another split/merge behavior is just creating/consuming a token before/after activity B, but it is not shown here.
@@ -27,29 +27,29 @@ The advantage of creating decision nodes is that we can locally decide the merge
 This is more performant than checking if a merge is allowed globally (see [[1]](https://doi.org/10.1016/j.is.2021.101934)).
 We still advise against using inclusive gateways due to their complex nature.
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge.svg)
+![BPMN rule to merge an inclusive gateway variant A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge.svg)
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_merge.svg)
+![BPMN rule to merge an inclusive gateway variant AB](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_merge.svg)
 
 # Rule Generation Template
 
-
+![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/iG_rule_template.svg)
 
 # Example GT rules in Groove
 
 The three following rules implement the three possible scenarios of token creation by the inclusive gateway.
 The decision taken for a certain scenario is recorded in a new decision object such that it can be reused when merging.
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_groove.png)
+![Groove rule to split an inclusive gateway variant A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_groove.png)
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_groove.png)
+![Groove rule to split an inclusive gateway variant AB](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_groove.png)
 
 The rule below shows the merge rule for the split rule shown directly above.
 An equivalent split/merge rule exists for the B scenario, which consumes the corresponding decision.
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge_groove.png)
+![Groove rule to merge an inclusive gateway variant A](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_a_merge_groove.png)
 
-![BPMN Process with inclusive gateways](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_merge_groove.png)
+![Groove rule to merge an inclusive gateway variant AB](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/decision_ab_merge_groove.png)
 
 # References
 
