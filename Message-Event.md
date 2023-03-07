@@ -1,4 +1,6 @@
 # Example BPMN model
+Camunda explains message events well [here](https://docs.camunda.org/manual/7.18/reference/bpmn20/events/message-events/).
+
 We use the following BPMN model to describe the Formalization of BPMN message events.
 
 ![BPMN Process with message throw and catch events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/message-event.svg)
