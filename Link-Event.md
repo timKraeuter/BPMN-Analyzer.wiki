@@ -1,4 +1,6 @@
 # Example BPMN model
+Camunda explains link events well [here](https://docs.camunda.org/manual/7.18/reference/bpmn20/events/link-events/).
+
 We use the following BPMN model to describe the formalization of BPMN `link event`s.
 
 ![BPMN Process with link events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/link-event.svg)
