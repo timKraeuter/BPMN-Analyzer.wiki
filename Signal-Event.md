@@ -12,7 +12,7 @@ We use the following BPMN model to describe the formalization of BPMN signal eve
 
 # Rule Generation Template
 
-signal throw event (STE)
+signal intermediate throw event (SITE)
 
 
 # Example GT rules in Groove
@@ -20,6 +20,11 @@ signal throw event (STE)
 
 ![BPMN Process with signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_event_groove_rule_throw1.png)
 
-The rule above implements the `STE` _throw 1_, while the rule below implements the `STE` _throw 2_.
+The rule above implements the `SITE` _throw 1_.
+It starts two new processes since it interacts with two signal start events (`SSE`).
+
+The rule below implements the `SITE` _throw 2_.
+It triggers the two signal intermediate catch events (`SICE`) _catch 2_.
+Thus, any amount of waiting tokens (forAll quantification) are moved through the `SICE`.
 
 ![BPMN Process with signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_event_groove_rule_throw2.png)
