@@ -25,6 +25,6 @@ It starts two new processes since it interacts with two signal start events (`SS
 
 The rule below implements the `SITE` _throw 2_.
 It triggers the two signal intermediate catch events (`SICE`) _catch 2_.
-Thus, any amount of waiting tokens (forAll quantification) are moved through the `SICE`.
+Thus, any waiting tokens (`forAll` quantification) are moved through the `SICE`.
 
 ![BPMN Process with signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_event_groove_rule_throw2.png)
