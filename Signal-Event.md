@@ -11,10 +11,10 @@ We use the following BPMN model to describe the formalization of BPMN signal eve
 ![Rule to execute throw1](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_rule_throw_1.svg)
 
 The rule above implements the signal intermediate throw event (`SITE`) _throw 1_.
-It starts two new processes since it interacts with two signal start events (`SSE`).
+It starts two new processes since it interacts with two signal start events (`SSEs`).
 
 The rule below implements the `SITE` _throw 2_.
-It triggers the two signal intermediate catch events (`SICE`) _catch 2_.
+It triggers the two signal intermediate catch events (`SICEs`) _catch 2_.
 Thus, any waiting tokens (`forAll` quantification) are moved through the `SICE`.
 
 ![Rule to execute throw2](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_rule_throw_2.svg)
