@@ -21,6 +21,13 @@ Thus, any waiting tokens (`forAll` quantification) are moved through the `SICE`.
 
 # Rule Generation Template
 
+The rule generation templates below show how `SITEs` are implemented.
+The signal behavior is the same for signal end events `SEEs`.
+A `SITE` can trigger any matching `SICE` with the same signal event definition (here, we use the same name to indicate this).
+
+The first rule generation template describes how all matching `SICEs` are triggered.
+The second rule generation template shows how new processes are started if matching `SSE` are present.
+
 ![Rule generation templates for signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_rule_template.svg)
 
 # Example GT rules in Groove
