@@ -21,8 +21,9 @@ Thus, any waiting tokens (`forAll` quantification) are moved through the `SICE`.
 
 # Rule Generation Template
 
-# Example GT rules in Groove
+![Rule generation templates for signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_rule_template.svg)
 
+# Example GT rules in Groove
 
 ![BPMN Process with signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_event_groove_rule_throw1.png)
 
