@@ -27,10 +27,10 @@ Thus, any waiting tokens (`forAll` quantification) are moved through the `SICE`.
 ![BPMN Process with signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_event_groove_rule_throw1.png)
 
 The rule above implements the `SITE` _throw 1_.
-It starts two new processes since it interacts with two signal start events (`SSE`).
+It starts two new processes since it interacts with two `SSEs`.
 
 The rule below implements the `SITE` _throw 2_.
-It triggers the two signal intermediate catch events (`SICE`) _catch 2_.
+It triggers the two `SICEs` _catch 2_.
 Thus, any waiting tokens (`forAll` quantification) are moved through the `SICE`.
 
 ![BPMN Process with signal events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/signal_event_groove_rule_throw2.png)
