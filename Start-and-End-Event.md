@@ -5,9 +5,6 @@ We use the following BPMN model to describe the formalization of BPMN `start` an
 
 # Example GT rules
 
-![Rule for a start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_rule.svg)
-
-The rule above triggers the start event.
 The rule below triggers the end event.
 The rules only show the parts of the BPMN process model affected by the rule application.
 All other parts of the given BPMN process model are not shown.
@@ -16,11 +13,9 @@ All other parts of the given BPMN process model are not shown.
 
 # Rule Generation Template
 
-Tokens on start events are deleted by start event rules, while one token for each outgoing sequence flow is added.
-If a start event has more than one outgoing sequence flow, it creates one token for each.
-Initially, the tokens on the start events are given by the start graph of the graph transformation system.
+Start events do not need GT rules since the start graph of the GT system will contain a token for each outgoing sequence flow of a none start event. 
 
-![Rule Generation Template for Start and End Events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_end_template.svg)
+![Rule Generation Template for End Events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_end_template.svg)
 
 End event rules delete tokens one by one for each incoming sequence flow.
 However, they do not terminate processes.
@@ -28,9 +23,6 @@ A generic rule terminates processes (see [[Process Termination|Process Terminati
 
 # Example GT rules in Groove
 
-![Groove Rule for the start event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_rule.png)
-
-Above, you can see the Groove rule for start event.
 The Groove rule for the end event is shown below.
 
 ![Groove Rule for the end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/end_rule.png)
