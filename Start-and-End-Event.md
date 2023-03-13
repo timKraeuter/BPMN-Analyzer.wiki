@@ -13,7 +13,7 @@ All other parts of the given BPMN process model are not shown.
 
 # Rule Generation Template
 
-Start events do not need GT rules since the start graph of the GT system will contain a token for each outgoing sequence flow of a none start event. 
+Start events do not need GT rules since the start graph of the GT system will contain a token for each outgoing sequence flow of a none start event (see [ICGT paper](https://github.com/timKraeuter/ICGT-2023/blob/main/paper.pdf)). 
 
 ![Rule Generation Template for End Events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/end_template.svg)
 
