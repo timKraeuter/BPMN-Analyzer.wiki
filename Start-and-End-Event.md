@@ -15,7 +15,7 @@ All other parts of the given BPMN process model are not shown.
 
 Start events do not need GT rules since the start graph of the GT system will contain a token for each outgoing sequence flow of a none start event. 
 
-![Rule Generation Template for End Events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/start_end_template.svg)
+![Rule Generation Template for End Events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/end_template.svg)
 
 End event rules delete tokens one by one for each incoming sequence flow.
 However, they do not terminate processes.
