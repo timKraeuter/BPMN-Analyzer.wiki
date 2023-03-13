@@ -41,7 +41,7 @@ The rule above starts the _Subprocess B_. Since the subprocess does not have sta
 
 Subprocess execution is similar to activity execution.
 The upper template generates one rule for each incoming sequence flow.
-The rule deletes an incoming token and adds a process snapshot representing a subprocess with a token at each start event.
+The rule deletes an incoming token and adds a process snapshot representing a subprocess with a token at the outgoing sequence flows for each start event.
 The bottom rule template generates one rule to delete a terminated process snapshot and adds tokens at each outgoing sequence flow.
 A generic rule terminates subprocesses (see [[Process Termination|Process Termination]]) if they neither have tokens nor subprocesses.
 
