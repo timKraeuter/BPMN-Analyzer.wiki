@@ -1,9 +1,11 @@
 We implemented a comprehensive test suite to test the correct generation of the graph transformation rules, as described on the other pages.
-The test classes can be found in the subproject [**generator**](https://github.com/timKraeuter/Rewrite_Rule_Generation).
+The tests contain an expected graph grammar for each BPMN model, which is then compared to the generated graph grammar.
+State space exploration for each expected graph grammar was run manually to check correct execution semantics.
+
+The test classes are in the subproject [**generator**](https://github.com/timKraeuter/Rewrite_Rule_Generation).
 The BPMN files (see the folder **bpmnModelsSemanticsTest**) and generated graph grammars from the BPMN models
 can be
-found [here](https://github.com/timKraeuter/Rewrite_Rule_Generation/tree/master/generator/src/test/resources/bpmn)
-.
+found [here](https://github.com/timKraeuter/Rewrite_Rule_Generation/tree/master/generator/src/test/resources/bpmn).
 
 | BPMN feature                                | Test class                      | Test case                                                                                                                |
 |---------------------------------------------|---------------------------------|--------------------------------------------------------------------------------------------------------------------------|
