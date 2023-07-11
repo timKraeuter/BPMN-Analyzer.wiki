@@ -62,7 +62,7 @@ to test our implementation of the BPMN features.
 | Compensation Events                                                                                          | X            |               |            |           |
 | Conditional Events                                                                                           |              |               |            |           |
 | [Link events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Link-Event)                        | X            |               |            | X         |
-| Signal Events                                                                                                | X            |               |            | X         |
+| [Signal Events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Signal-Event)                                                                                                | X            |               |            | X         |
 | Multiple Events                                                                                              |              |               |            |           |
 | [Terminate events](https://github.com/timKraeuter/Rewrite_Rule_Generation/wiki/Terminate-End-Event)          | X            | X             | X          | X         |
 | Boundary Events                                                                                              | X            |               | X          | X         |
