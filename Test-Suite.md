@@ -32,6 +32,7 @@ found [here](https://github.com/timKraeuter/Rewrite_Rule_Generation/tree/master/
 |                                             |                                 | [Two End Events](https://cawemo.com/share/e1777355-d0cc-45d0-8f01-87d08ba2b5ef)                                          |
 |                                             |                                 | [Terminate End Event](https://cawemo.com/share/e579995b-65f3-4146-a974-f136f5fd949b)                                     |
 |                                             |                                 | [Link Event](https://cawemo.com/share/519f49aa-e3ec-4d6d-8425-3933f93f974d)                                              |
+|                                             |                                 | [Link Event with definition](https://cawemo.com/share/897e2113-34ff-4954-b7b6-f8a42f87a614)                              |
 |                                             |                                 | [Signal events](https://cawemo.com/share/e13f777e-dca2-45e9-8018-0b9d0c4b34cc)                                           |
 |                                             |                                 | [Signal events - Multi Activation](https://cawemo.com/share/6a29e7e5-bf10-4b3e-bb40-2ff8591f7e0c)                        |
 |                                             |                                 | [Signal events - Multi Activation - Same Process](https://cawemo.com/share/813dee70-ddc2-4a71-a965-1b6a2d28c7fa)         |
