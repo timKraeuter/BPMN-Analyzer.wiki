@@ -1,7 +1,7 @@
 # Example BPMN model
 We use the following BPMN model to describe the formalization of `parallel gateway`s.
 
-![BPMN process with a parallel gateway followed by two tasks](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/parallel-gateway.svg)
+[![BPMN process with a parallel gateway followed by two tasks](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/parallel-gateway.svg)](https://github.com/timKraeuter/Rewrite_Rule_Generation/blob/master/documentation/wiki/models/parallel-gateway.bpmn)
 
 # Example GT rules
 
