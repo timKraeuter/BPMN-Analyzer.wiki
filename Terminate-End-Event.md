@@ -1,4 +1,6 @@
 # Example BPMN model
+Camunda explains terminate end events well [here](https://docs.camunda.org/manual/7.18/reference/bpmn20/events/terminate-event/).
+
 We use the following BPMN model to describe the formalization of BPMN `terminate end event`s.
 
 [![BPMN Process with a terminate end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_end_event.svg)](https://github.com/timKraeuter/Rewrite_Rule_Generation/blob/master/documentation/wiki/models/terminate-end-event.bpmn)
