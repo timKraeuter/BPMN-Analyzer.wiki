@@ -3,7 +3,7 @@ Camunda explains message events well [here](https://docs.camunda.org/manual/7.18
 
 We use the following BPMN model to describe the Formalization of BPMN message events.
 
-![BPMN Process with message throw and catch events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/message-event.svg)
+[![BPMN Process with message throw and catch events](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/message-event.svg)](https://github.com/timKraeuter/Rewrite_Rule_Generation/blob/master/documentation/wiki/models/message-event.bpmn)
 
 The message intermediate throw event (`MITE`) has two outgoing message flows.
 The first message flow targets the message intermediate catch event (`MICE`) in the _process M2_, and the second message flows targets a message start event (`MSE`) in the _process M3_.
