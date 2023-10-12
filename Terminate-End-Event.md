@@ -1,7 +1,7 @@
 # Example BPMN model
 We use the following BPMN model to describe the formalization of BPMN `terminate end event`s.
 
-[!![BPMN Process with a terminate end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_end_event.svg)](https://github.com/timKraeuter/Rewrite_Rule_Generation/blob/master/documentation/wiki/models/terminate-end-event.bpmn)
+[![BPMN Process with a terminate end event](https://raw.githubusercontent.com/timKraeuter/Rewrite_Rule_Generation/master/documentation/wiki/terminate_end_event.svg)](https://github.com/timKraeuter/Rewrite_Rule_Generation/blob/master/documentation/wiki/models/terminate-end-event.bpmn)
 
 # Example GT rules
 
